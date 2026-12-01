@@ -2,7 +2,7 @@
   <img src="assets/header-wave.svg" width="100%" alt="header wave"/>
 </p>
 
-<h1 align="center">Hey, I'm Whitney 👋 <code>WhitneyTheByteWiz</code></h1>
+<h1 align="center"><code>whitney</code></h1>
 
 <p align="center">
   <b>Computer Engineer in the making · Software developer by practice · Systems explorer by curiosity</b>
@@ -20,17 +20,40 @@
 ### `whoami`
 
 ```bash
-whitney@bytewiz:~$ cat /etc/passwd | grep whitney
-whitney:x:1000:1000:Whitney The Byte Wiz,,,:/home/whitney:/bin/zsh
+whitney@bytewiz:~$ whoami
+whitney
 
-whitney@bytewiz:~$ cat interests.txt
-software_engineering
-reverse_engineering
-artificial_intelligence
-embedded_systems
-developer_tooling
-technical_writing
-open_source
+whitney@bytewiz:~$ cat /etc/os-release
+PRETTY_NAME="Arch Linux"
+NAME="Arch Linux"
+VERSION_ID="rolling"
+ID=arch
+HOME_URL="https://archlinux.org/"
+
+whitney@bytewiz:~$ cat /proc/version
+Linux version 6.11.5-arch1-1 (linux@archlinux) #1 SMP PREEMPT_DYNAMIC
+
+whitney@bytewiz:~$ cat ~/.config/profile
+username=whitney
+host=bytewiz
+shell=/bin/zsh
+editor=nvim
+wm=hyprland
+distro=arch
+uptime=∞
+
+whitney@bytewiz:~$ cat interests.txt | column
+software_engineering    reverse_engineering     artificial_intelligence
+embedded_systems        developer_tooling       technical_writing
+open_source             formal_verification     systems_programming
+rust_internals          kernel_debugging        compiler_design
+
+whitney@bytewiz:~$ ps aux | grep -E "(code|debug|build|learn)" | head -5
+whitney   1247  2.3  1.2  REA-contrib      PE/IAT parsing + Levenshtein MCP
+whitney   1892  1.8  0.9  OpenCode-Bridge  Electron + Cloudflare tunnels
+whitney   2156  3.1  2.1  RFID-Attendance  ESP32 + ASP.NET Core + SignalR
+whitney   3001  0.7  4.2  Diodes-Ref       161k words, 67 hand-drawn figs
+whitney   4023  1.1  0.5  Kai-Assistant    Kotlin + ML Kit voice MVP
 ```
 
 ---
