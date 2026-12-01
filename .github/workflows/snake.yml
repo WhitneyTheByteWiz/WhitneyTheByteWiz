@@ -5,6 +5,9 @@ on:
     - cron: '0 0 * * 0'  # Every Sunday
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   generate:
     runs-on: ubuntu-latest
@@ -28,3 +31,4 @@ jobs:
           message: "Update snake animation"
           add: 'dist/'
           push: true
+          token: ${{ secrets.GITHUB_TOKEN }}
