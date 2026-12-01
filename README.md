@@ -115,3 +115,6 @@ Based in Lusaka, Zambia, studying Computer Engineering at Copperbelt University.
 <p align="center">
   <img src="assets/footer.svg" width="100%" alt="footer"/>
 </p>
+
+<style>.hvt:hover{color:#C9A44C}</style>
+<span class="hvt" onmouseover="this.style.color='red'" style="color:#00FF00">HVRTEST</span>
