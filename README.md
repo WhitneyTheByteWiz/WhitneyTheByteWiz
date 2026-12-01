@@ -17,54 +17,6 @@
 
 ---
 
-### `whoami`
-
-```powershell
-PS C:\Users\coffin> whoami
-whitney
-
-PS C:\Users\coffin> systeminfo /fo list | findstr /B /C:"OS Name" /C:"OS Version"
-OS Name:           Microsoft Windows 11 Pro
-OS Version:        10.0.26100 N/A Build 26100
-
-PS C:\Users\coffin> $PSVersionTable
-Name                           Value
-----                           -----
-PSVersion                      7.6.9
-PSEdition                      Core
-GitCommitId                    7.6.9
-OS                             Microsoft Windows 11 Pro
-Platform                       Win32NT
-PSCompatibleVersions           {1.0, 2.0, 3.0, 4.0...}
-
-PS C:\Users\coffin> $env:SHELL
-C:\Program Files\PowerShell\7\pwsh.exe
-
-PS C:\Users\coffin> $env:EDITOR
-code
-
-PS C:\Users\coffin> cat interests.txt
-software_engineering
-reverse_engineering
-artificial_intelligence
-embedded_systems
-developer_tooling
-technical_writing
-open_source
-
-PS C:\Users\coffin> Get-Process | Where-Object {$_.ProcessName -match "code|devenv|pwsh|opencode"} | Select-Object Id, ProcessName, CPU, WS -First 5
-
-Id    ProcessName     CPU      WS(MB)
---    -----------     ---      ------
-1247  pwsh            2.3       145
-1892  Code            1.8       420
-2156  opencode        3.1       890
-3001  dotnet          0.7       210
-4023  MSBuild         1.1       180
-```
-
----
-
 ### `ls -la /current/focus/`
 
 | Area | What I'm Digging Into |
