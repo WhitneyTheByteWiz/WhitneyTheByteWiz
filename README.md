@@ -12,6 +12,7 @@
   <img src="https://img.shields.io/badge/📍_Lusaka,_Zambia-000?style=flat-square&color=2E86AB" />
   <img src="https://img.shields.io/badge/🎓_Copperbelt_University-000?style=flat-square&color=2E86AB" />
   <img src="https://img.shields.io/badge/💻_Computer_Engineering-000?style=flat-square&color=2E86AB" />
+  <img src="https://img.shields.io/badge/🌙_UTC%2B2-000?style=flat-square&color=2E86AB" />
 </p>
 
 ---
@@ -94,7 +95,7 @@ open_source
 
 ### 🔬 [REA — Reverse Engineering Assistant](https://github.com/morluto/rea)
 
-**Core Contributor** · `C#` `TypeScript` `MCP` · [![REA Stars](https://img.shields.io/github/stars/morluto/rea?style=flat-square&color=gold)](https://github.com/morluto/rea)
+**Core Contributor** · `C#` `TypeScript` `MCP` · [![REA Stars](https://img.shields.io/github/stars/morluto/rea?style=flat-square&color=gold)](https://github.com/morluto/rea) · [![REA Forks](https://img.shields.io/github/forks/morluto/rea?style=flat-square&color=silver)](https://github.com/morluto/rea)
 
 > An agentic reverse-engineering system from app behavior down to native binaries.
 
@@ -132,9 +133,9 @@ open_source
 │   ESP32     │ ─────────> │  ASP.NET    │ ───────────> │   React 18  │
 │  + RC522    │            │  Core 10    │              │   Frontend  │
 └─────────────┘            └─────────────┘              └─────────────┘
-                                                          ▲
-                                                          │ SQL Server
-                                                          │ (StudentAttendanceSystem)
+                                                           ▲
+                                                           │ SQL Server
+                                                           │ (StudentAttendanceSystem)
 ```
 
 - Offline demo mode (`VITE_MOCK=true`) for evaluation
@@ -184,7 +185,7 @@ open_source
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=WhitneyTheByteWiz&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=2E86AB&text_color=c9d1d9&icon_color=2E86AB&border_color=30363d)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=WhitneyTheByteWiz&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=2E86AB&text_color=c9d1d9&icon_color=2E86AB&border_color=30363d&rank_icon=github)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=WhitneyTheByteWiz&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=2E86AB&text_color=c9d1d9&border_color=30363d)
 
@@ -199,6 +200,8 @@ open_source
 <div align="center">
 
 ![Profile Views](https://komarev.com/ghpvc/?username=WhitneyTheByteWiz&style=flat-square&color=2E86AB&label=Profile+Views)
+![GitHub Followers](https://img.shields.io/github/followers/WhitneyTheByteWiz?style=flat-square&color=2E86AB&label=Followers)
+![GitHub Stars](https://img.shields.io/github/stars/WhitneyTheByteWiz?style=flat-square&color=F18F01&label=Stars)
 
 </div>
 
@@ -233,6 +236,22 @@ I enjoy the engineering behind explaining engineering.
 
 ---
 
+## 📚 Currently Reading / Exploring
+
+<div align="center">
+
+| Book / Resource | Status | Progress |
+|----------------|--------|----------|
+| *Reverse Engineering for Beginners* (Dennis Yurichev) | 📖 Reading | ~60% |
+| *Windows Internals* (Pavel Yosifovich) | 📖 Reading | ~40% |
+| *Structure and Interpretation of Computer Programs* | 🔄 Re-reading | ~30% |
+| *Mathematics for Machine Learning* | 📚 Queued | 0% |
+| *Designing Data-Intensive Applications* | 📚 Queued | 0% |
+
+</div>
+
+---
+
 ## 🤝 Let's Connect
 
 <div align="center">
@@ -241,6 +260,7 @@ I enjoy the engineering behind explaining engineering.
 [![Email](https://img.shields.io/badge/Email-whitneyjrsyulikwa@gmail.com-D14836?style=for-the-badge&logo=gmail)](mailto:whitneyjrsyulikwa@gmail.com)
 [![Chess](https://img.shields.io/badge/Chess-@apotki-000?style=for-the-badge&logo=chessdotcom&logoColor=white)](https://chess.com/@apotki)
 [![X](https://img.shields.io/badge/X-@WhitneyTheByteWiz-000?style=for-the-badge&logo=x)](https://x.com/WhitneyTheByteWiz)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/whitneyjrsyulikwa)
 
 </div>
 
@@ -279,5 +299,46 @@ No activity tracked yet
 - [ ] Experiment with ElectricSQL + CRDTs
 - [ ] Write about Windows internals debugging
 - [ ] Contribute to OpenClaw ecosystem
+- [ ] Learn Lean 4 for formal verification
+- [ ] Build a local-first sync engine
+
+</details>
+
+<details>
+<summary><b>🏆 GitHub Achievements</b></summary>
+
+<div align="center">
+
+![Achievement: Pull Shark](https://github.githubassets.com/assets/pull-shark-default-8b04c2bd058e.png)
+![Achievement: Quickdraw](https://github.githubassets.com/assets/quickdraw-default-39c6aec8ff89.png)
+![Achievement: YOLO](https://github.githubassets.com/assets/yolo-default-be0bbff04951.png)
+![Achievement: Pair Extraordinaire](https://github.githubassets.com/assets/pair-extraordinaire-default-a0b2b472348c.png)
+![Achievement: Starstruck](https://github.githubassets.com/assets/starstruck-default-b71ec4d7766a.png)
+![Achievement: Arctic Code Vault Contributor](https://github.githubassets.com/assets/arctic-code-vault-contributor-default-df8d74122a06.png)
+
+</div>
+
+</details>
+
+<details>
+<summary><b>🗺️ Visitor Map</b></summary>
+
+<div align="center">
+
+[![Visitor Map](https://visitor-badge.laobi.icu/badge?page_id=WhitneyTheByteWiz.WhitneyTheByteWiz&style=flat-square&color=2E86AB)](https://github.com/WhitneyTheByteWiz)
+
+</div>
+
+</details>
+
+<details>
+<summary><b>💡 Random Facts</b></summary>
+
+- First program: `10 PRINT "HELLO"; 20 GOTO 10` on a borrowed laptop
+- Built my first PCB (KiCad) for an ESP32 RFID reader — it actually worked
+- Wrote 161k words on diodes/transistors because the textbook was confusing
+- Prefer `zsh` + `starship` + `neovim` over VS Code (sometimes)
+- Can debug a PE import table faster than I can order coffee
+- Zambia 🇿🇲 — the copper belt runs through my veins
 
 </details>
