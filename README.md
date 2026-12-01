@@ -14,6 +14,10 @@ Based in Lusaka, Zambia 🇿🇲, studying Computer Engineering at Copperbelt Un
   <img src="assets/cycle.svg" width="640" alt="Build, Break, Understand, Rebuild"/>
 </p>
 
+<p align="center">
+  <img src="assets/aspire.svg" width="640" alt="Computer Engineer, Systems Explorer, Reverse Engineer, AI Agent Builder"/>
+</p>
+
 ---
 
 <img src="assets/wave-separator.svg" width="100%" alt=""/>
