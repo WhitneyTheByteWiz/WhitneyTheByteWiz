@@ -10,6 +10,10 @@ Most of my time goes into **reverse engineering** (PE/ELF parsing, state machine
 
 Based in Lusaka, Zambia 🇿🇲, studying Computer Engineering at Copperbelt University.
 
+<p align="center">
+  <img src="assets/cycle.svg" width="640" alt="Build, Break, Understand, Rebuild"/>
+</p>
+
 ---
 
 <img src="assets/wave-separator.svg" width="100%" alt=""/>
