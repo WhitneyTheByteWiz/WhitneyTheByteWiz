@@ -1,24 +1,25 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 110" font-family="'Noto Serif JP', 'Georgia', serif">
   <defs>
-    <linearGradient id="footGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#2A2136"/>
-      <stop offset="50%" stop-color="#5A4A6E"/>
-      <stop offset="100%" stop-color="#2A2136"/>
+    <linearGradient id="footInk" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0D0D0D"/>
+      <stop offset="45%" stop-color="#4A4A4A"/>
+      <stop offset="70%" stop-color="#C9A44C"/>
+      <stop offset="100%" stop-color="#0D0D0D"/>
     </linearGradient>
   </defs>
-  <rect width="1200" height="110" fill="#16121F"/>
-  <path fill="url(#footGrad)" fill-opacity="0.45">
+  <rect width="1200" height="110" fill="#0D0D0D"/>
+  <path fill="url(#footInk)" fill-opacity="0.4">
     <animate attributeName="d"
       values="M0,36 C150,64 300,16 450,36 C600,64 750,16 900,36 C1050,64 1150,16 1200,36 L1200,110 L0,110 Z;
               M0,36 C150,16 300,64 450,36 C600,16 750,64 900,36 C1050,16 1150,64 1200,36 L1200,110 L0,110 Z;
               M0,36 C150,64 300,16 450,36 C600,64 750,16 900,36 C1050,64 1150,16 1200,36 L1200,110 L0,110 Z"
       dur="7s" repeatCount="indefinite"/>
   </path>
-  <text x="600" y="50" text-anchor="middle" font-size="16" fill="#E8E0F0" letter-spacing="6">
+  <text x="600" y="50" text-anchor="middle" font-size="16" fill="#E8E2D4" letter-spacing="6">
     静けさの中で、また逢う
     <animate attributeName="opacity" values="0.5;1;0.5" dur="4s" repeatCount="indefinite"/>
   </text>
-  <text x="600" y="78" text-anchor="middle" font-size="12" fill="#8B82A8" letter-spacing="3">
+  <text x="600" y="78" text-anchor="middle" font-size="12" fill="#8A8A8A" letter-spacing="3">
     in stillness, we meet again — see you at the next commit
     <animate attributeName="opacity" values="0;1" dur="1.5s" fill="freeze"/>
   </text>
