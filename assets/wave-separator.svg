@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 120" preserveAspectRatio="none">
   <defs>
     <linearGradient id="waveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#8B0000">
-        <animate attributeName="stop-color" values="#8B0000;#C5A55A;#8B0000" dur="8s" repeatCount="indefinite"/>
+      <stop offset="0%" stop-color="#B51A2B">
+        <animate attributeName="stop-color" values="#B51A2B;#FFA586;#B51A2B" dur="8s" repeatCount="indefinite"/>
       </stop>
-      <stop offset="50%" stop-color="#C5A55A">
-        <animate attributeName="stop-color" values="#C5A55A;#8B0000;#C5A55A" dur="8s" repeatCount="indefinite"/>
+      <stop offset="50%" stop-color="#FFA586">
+        <animate attributeName="stop-color" values="#FFA586;#B51A2B;#FFA586" dur="8s" repeatCount="indefinite"/>
       </stop>
-      <stop offset="100%" stop-color="#6B0000">
-        <animate attributeName="stop-color" values="#6B0000;#8B0000;#6B0000" dur="8s" repeatCount="indefinite"/>
+      <stop offset="100%" stop-color="#541A2E">
+        <animate attributeName="stop-color" values="#541A2E;#B51A2B;#541A2E" dur="8s" repeatCount="indefinite"/>
       </stop>
     </linearGradient>
   </defs>

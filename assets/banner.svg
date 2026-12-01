@@ -1,16 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" preserveAspectRatio="xMidYMid slice">
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0a0a0a"/>
-      <stop offset="50%" stop-color="#141414"/>
-      <stop offset="100%" stop-color="#0a0a0a"/>
+      <stop offset="0%" stop-color="#16162F"/>
+      <stop offset="50%" stop-color="#1E1E3A"/>
+      <stop offset="100%" stop-color="#16162F"/>
     </linearGradient>
     <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#8B0000">
-        <animate attributeName="stop-color" values="#8B0000;#C5A55A;#8B0000" dur="6s" repeatCount="indefinite"/>
+      <stop offset="0%" stop-color="#B51A2B">
+        <animate attributeName="stop-color" values="#B51A2B;#FFA586;#B51A2B" dur="6s" repeatCount="indefinite"/>
       </stop>
-      <stop offset="100%" stop-color="#C5A55A">
-        <animate attributeName="stop-color" values="#C5A55A;#8B0000;#C5A55A" dur="6s" repeatCount="indefinite"/>
+      <stop offset="100%" stop-color="#FFA586">
+        <animate attributeName="stop-color" values="#FFA586;#B51A2B;#FFA586" dur="6s" repeatCount="indefinite"/>
       </stop>
     </linearGradient>
     <filter id="glow">
@@ -21,52 +21,52 @@
       </feMerge>
     </filter>
     <linearGradient id="moonGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#C5A55A"/>
-      <stop offset="100%" stop-color="#8B7D3C"/>
+      <stop offset="0%" stop-color="#FFA586"/>
+      <stop offset="100%" stop-color="#B51A2B"/>
     </linearGradient>
   </defs>
   
   <!-- Background -->
   <rect width="1200" height="300" fill="url(#bg)"/>
   
-  <!-- Rising sun circle -->
-  <circle cx="900" cy="150" r="80" fill="url(#moonGrad)" opacity="0.15">
-    <animate attributeName="opacity" values="0.15;0.25;0.15" dur="4s" repeatCount="indefinite"/>
+  <!-- Moon/sun circle -->
+  <circle cx="900" cy="150" r="80" fill="url(#moonGrad)" opacity="0.12">
+    <animate attributeName="opacity" values="0.12;0.22;0.12" dur="4s" repeatCount="indefinite"/>
   </circle>
-  <circle cx="900" cy="150" r="60" fill="url(#moonGrad)" opacity="0.2">
-    <animate attributeName="opacity" values="0.2;0.35;0.2" dur="4s" repeatCount="indefinite" begin="1s"/>
+  <circle cx="900" cy="150" r="60" fill="url(#moonGrad)" opacity="0.18">
+    <animate attributeName="opacity" values="0.18;0.3;0.18" dur="4s" repeatCount="indefinite" begin="1s"/>
   </circle>
   
-  <!-- Grid lines (subtle) -->
-  <g stroke="#8B0000" stroke-width="0.5" opacity="0.1">
+  <!-- Grid lines -->
+  <g stroke="#384358" stroke-width="0.5" opacity="0.2">
     <line x1="0" y1="75" x2="1200" y2="75">
-      <animate attributeName="opacity" values="0.1;0.25;0.1" dur="4s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.2;0.4;0.2" dur="4s" repeatCount="indefinite"/>
     </line>
     <line x1="0" y1="150" x2="1200" y2="150">
-      <animate attributeName="opacity" values="0.1;0.25;0.1" dur="4s" repeatCount="indefinite" begin="1s"/>
+      <animate attributeName="opacity" values="0.2;0.4;0.2" dur="4s" repeatCount="indefinite" begin="1s"/>
     </line>
     <line x1="0" y1="225" x2="1200" y2="225">
-      <animate attributeName="opacity" values="0.1;0.25;0.1" dur="4s" repeatCount="indefinite" begin="2s"/>
+      <animate attributeName="opacity" values="0.2;0.4;0.2" dur="4s" repeatCount="indefinite" begin="2s"/>
     </line>
   </g>
 
-  <!-- Floating petals (sakura) -->
-  <g fill="#C5A55A">
+  <!-- Floating particles -->
+  <g fill="#FFA586">
     <circle cx="150" cy="60" r="2" opacity="0.5">
       <animate attributeName="cy" values="60;40;60" dur="4s" repeatCount="indefinite"/>
       <animate attributeName="opacity" values="0.5;0.9;0.5" dur="4s" repeatCount="indefinite"/>
     </circle>
-    <circle cx="1050" cy="240" r="2.5" fill="#8B0000" opacity="0.5">
+    <circle cx="1050" cy="240" r="2.5" fill="#B51A2B" opacity="0.5">
       <animate attributeName="cy" values="240;260;240" dur="5s" repeatCount="indefinite"/>
       <animate attributeName="opacity" values="0.5;0.9;0.5" dur="5s" repeatCount="indefinite"/>
     </circle>
-    <circle cx="500" cy="140" r="2" fill="#C5A55A" opacity="0.4">
+    <circle cx="500" cy="140" r="2" fill="#FFA586" opacity="0.4">
       <animate attributeName="cx" values="500;520;500" dur="6s" repeatCount="indefinite"/>
     </circle>
-    <circle cx="300" cy="250" r="1.5" fill="#8B0000" opacity="0.4">
+    <circle cx="300" cy="250" r="1.5" fill="#B51A2B" opacity="0.4">
       <animate attributeName="cy" values="250;230;250" dur="3.5s" repeatCount="indefinite"/>
     </circle>
-    <circle cx="1100" cy="60" r="2" fill="#C5A55A" opacity="0.4">
+    <circle cx="1100" cy="60" r="2" fill="#FFA586" opacity="0.4">
       <animate attributeName="cx" values="1100;1120;1100" dur="5s" repeatCount="indefinite"/>
     </circle>
   </g>
@@ -78,13 +78,13 @@
   </text>
 
   <!-- Subtitle -->
-  <text x="600" y="185" text-anchor="middle" font-family="'Georgia', serif" font-size="16" fill="#8a8a8a" letter-spacing="4">
-    <tspan fill="#C5A55A">侍</tspan> engineer — systems, reverse engineering, building
+  <text x="600" y="185" text-anchor="middle" font-family="'Georgia', serif" font-size="16" fill="#8892A8" letter-spacing="4">
+    <tspan fill="#FFA586">侍</tspan> engineer — systems, reverse engineering, building
     <animate attributeName="opacity" values="0;1" dur="1s" begin="0.5s" fill="freeze"/>
   </text>
 
   <!-- Blinking cursor -->
-  <rect x="890" y="170" width="8" height="20" fill="#8B0000" opacity="1">
+  <rect x="890" y="170" width="8" height="20" fill="#B51A2B" opacity="1">
     <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
   </rect>
 
