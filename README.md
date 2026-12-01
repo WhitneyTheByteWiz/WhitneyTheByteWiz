@@ -4,16 +4,6 @@
 
 # wh1tn3y
 
-**65 contributions in the last year**
-
-<p align="center">
-  <img src="dist/github-contribution-grid-snake.svg" alt="Snake eating the contribution graph" width="100%"/>
-</p>
-
-<p align="center">
-  <img src="dist/contribution-grid.svg" alt="Contribution graph" width="100%"/>
-</p>
-
 Computer engineer in the making, systems explorer by curiosity. I take things apart until I understand them — binaries, protocols, assumptions — then build something that proves I actually do.
 
 Most of my time goes into **reverse engineering** (PE/ELF parsing, state machines, REA internals), **systems work** (native binaries, Windows internals, kernel debugging), and **AI agents** (tool-use pipelines, MCP, automation).
@@ -104,7 +94,7 @@ Based in Lusaka, Zambia, studying Computer Engineering at Copperbelt University.
 ## 四 · 連絡先 — Find me
 
 <a href="https://github.com/WhitneyTheByteWiz">
-  <img src="https://img.shields.io/badge/GitHub-WhitneyTheByteWiz-1F1F1F?style=flat-square&logo=github&logoColor=E8E2D4" alt="GitHub"/>
+  <img src="https://img.shields.io/badge/GitHub-Wh1tn3yJR-1F1F1F?style=flat-square&logo=github&logoColor=E8E2D4" alt="GitHub"/>
 </a>
 <a href="mailto:whitneyjrsyulikwa@gmail.com">
   <img src="https://img.shields.io/badge/Email-get%20in%20touch-C9A44C?style=flat-square&logo=gmail&logoColor=E8E2D4" alt="Email"/>
