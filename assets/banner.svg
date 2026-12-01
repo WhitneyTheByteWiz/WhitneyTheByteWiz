@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="50%" stop-color="#161b22"/>
+      <stop offset="100%" stop-color="#0d1117"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2E86AB">
+        <animate attributeName="stop-color" values="#2E86AB;#A23B72;#F18F01;#2E86AB" dur="6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#F18F01">
+        <animate attributeName="stop-color" values="#F18F01;#2E86AB;#A23B72;#F18F01" dur="6s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1200" height="300" fill="url(#bg)"/>
+  
+  <!-- Animated grid lines -->
+  <g stroke="#2E86AB" stroke-width="0.5" opacity="0.1">
+    <line x1="0" y1="75" x2="1200" y2="75">
+      <animate attributeName="opacity" values="0.1;0.3;0.1" dur="4s" repeatCount="indefinite"/>
+    </line>
+    <line x1="0" y1="150" x2="1200" y2="150">
+      <animate attributeName="opacity" values="0.1;0.3;0.1" dur="4s" repeatCount="indefinite" begin="1s"/>
+    </line>
+    <line x1="0" y1="225" x2="1200" y2="225">
+      <animate attributeName="opacity" values="0.1;0.3;0.1" dur="4s" repeatCount="indefinite" begin="2s"/>
+    </line>
+    <line x1="300" y1="0" x2="300" y2="300">
+      <animate attributeName="opacity" values="0.1;0.3;0.1" dur="5s" repeatCount="indefinite" begin="0.5s"/>
+    </line>
+    <line x1="600" y1="0" x2="600" y2="300">
+      <animate attributeName="opacity" values="0.1;0.3;0.1" dur="5s" repeatCount="indefinite" begin="1.5s"/>
+    </line>
+    <line x1="900" y1="0" x2="900" y2="300">
+      <animate attributeName="opacity" values="0.1;0.3;0.1" dur="5s" repeatCount="indefinite" begin="2.5s"/>
+    </line>
+  </g>
+
+  <!-- Floating particles -->
+  <g fill="#2E86AB">
+    <circle cx="100" cy="50" r="2" opacity="0.6">
+      <animate attributeName="cy" values="50;30;50" dur="3s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.6;1;0.6" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1100" cy="250" r="3" fill="#F18F01" opacity="0.6">
+      <animate attributeName="cy" values="250;270;250" dur="4s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.6;1;0.6" dur="4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="600" cy="150" r="2" fill="#A23B72" opacity="0.6">
+      <animate attributeName="cx" values="600;620;600" dur="5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.6;1;0.6" dur="5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="200" cy="250" r="2" fill="#F18F01" opacity="0.5">
+      <animate attributeName="cy" values="250;230;250" dur="3.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1000" cy="50" r="2" fill="#2E86AB" opacity="0.5">
+      <animate attributeName="cx" values="1000;1020;1000" dur="4.5s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Main title -->
+  <text x="600" y="140" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="72" font-weight="bold" fill="url(#accent)" filter="url(#glow)">
+    whitney
+    <animate attributeName="opacity" values="0;1" dur="1s" fill="freeze"/>
+  </text>
+
+  <!-- Subtitle with typewriter cursor -->
+  <text x="600" y="185" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="18" fill="#8b949e">
+    <tspan fill="#2E86AB">$</tspan> engineer --focus=systems --curiosity=max
+    <animate attributeName="opacity" values="0;1" dur="1s" begin="0.5s" fill="freeze"/>
+  </text>
+
+  <!-- Blinking cursor -->
+  <rect x="870" y="170" width="10" height="20" fill="#F18F01" opacity="1">
+    <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Bottom accent line -->
+  <rect x="0" y="295" width="1200" height="5" fill="url(#accent)">
+    <animate attributeName="opacity" values="0.5;1;0.5" dur="3s" repeatCount="indefinite"/>
+  </rect>
+</svg>

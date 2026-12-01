@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 120" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="waveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2E86AB">
+        <animate attributeName="stop-color" values="#2E86AB;#A23B72;#F18F01;#2E86AB" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="50%" stop-color="#A23B72">
+        <animate attributeName="stop-color" values="#A23B72;#F18F01;#2E86AB;#A23B72" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#F18F01">
+        <animate attributeName="stop-color" values="#F18F01;#2E86AB;#A23B72;#F18F01" dur="8s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+  </defs>
+  
+  <!-- Animated wave layers -->
+  <path fill="url(#waveGrad)" fill-opacity="0.6">
+    <animate attributeName="d" 
+      values="M0,64 C120,120 240,8 360,64 C480,120 600,8 720,64 C840,120 960,8 1080,64 C1200,120 1320,8 1440,64 L1440,120 L0,120 Z;
+              M0,64 C120,8 240,120 360,64 C480,8 600,120 720,64 C840,8 960,120 1080,64 C1200,8 1320,120 1440,64 L1440,120 L0,120 Z;
+              M0,64 C120,120 240,8 360,64 C480,120 600,8 720,64 C840,120 960,8 1080,64 C1200,120 1320,8 1440,64 L1440,120 L0,120 Z"
+      dur="6s" repeatCount="indefinite"/>
+  </path>
+  
+  <path fill="url(#waveGrad)" fill-opacity="0.4">
+    <animate attributeName="d" 
+      values="M0,80 C120,40 240,120 360,80 C480,40 600,120 720,80 C840,40 960,120 1080,80 C1200,40 1320,120 1440,80 L1440,120 L0,120 Z;
+              M0,80 C120,120 240,40 360,80 C480,120 600,40 720,80 C840,120 960,40 1080,80 C1200,120 1320,40 1440,80 L1440,120 L0,120 Z;
+              M0,80 C120,40 240,120 360,80 C480,40 600,120 720,80 C840,40 960,120 1080,80 C1200,40 1320,120 1440,80 L1440,120 L0,120 Z"
+      dur="4s" repeatCount="indefinite"/>
+  </path>
+  
+  <path fill="url(#waveGrad)" fill-opacity="0.3">
+    <animate attributeName="d" 
+      values="M0,96 C160,60 320,132 480,96 C640,60 800,132 960,96 C1120,60 1280,132 1440,96 L1440,120 L0,120 Z;
+              M0,96 C160,132 320,60 480,96 C640,132 800,60 960,96 C1120,132 1280,60 1440,96 L1440,120 L0,120 Z;
+              M0,96 C160,60 320,132 480,96 C640,60 800,132 960,96 C1120,60 1280,132 1440,96 L1440,120 L0,120 Z"
+      dur="5s" repeatCount="indefinite"/>
+  </path>
+</svg>
