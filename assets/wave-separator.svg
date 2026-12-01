@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 80" preserveAspectRatio="none">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 100" preserveAspectRatio="none">
   <defs>
     <linearGradient id="inkGrad" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#0D0D0D"/>
-      <stop offset="35%" stop-color="#3A3A3A"/>
+      <stop offset="35%" stop-color="#4A4A4A"/>
       <stop offset="65%" stop-color="#8A8A8A"/>
       <stop offset="100%" stop-color="#0D0D0D"/>
     </linearGradient>
@@ -11,19 +11,58 @@
       <stop offset="50%" stop-color="#C9A44C"/>
       <stop offset="100%" stop-color="#7A5C1E"/>
     </linearGradient>
+    <linearGradient id="boneGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2B2B2B"/>
+      <stop offset="50%" stop-color="#E8E2D4"/>
+      <stop offset="100%" stop-color="#2B2B2B"/>
+    </linearGradient>
   </defs>
-  <path fill="url(#inkGrad)" fill-opacity="0.55">
-    <animate attributeName="d"
-      values="M0,40 C180,60 360,20 540,40 C720,60 900,20 1080,40 C1260,60 1380,20 1440,40 L1440,80 L0,80 Z;
-              M0,40 C180,20 360,60 540,40 C720,20 900,60 1080,40 C1260,20 1380,60 1440,40 L1440,80 L0,80 Z;
-              M0,40 C180,60 360,20 540,40 C720,60 900,20 1080,40 C1260,60 1380,20 1440,40 L1440,80 L0,80 Z"
-      dur="8s" repeatCount="indefinite"/>
+
+  <!-- back swell -->
+  <path fill="#161616" fill-opacity="0.95">
+    <animate attributeName="d" dur="13s" repeatCount="indefinite"
+      values="M0,44 C180,62 360,26 540,44 C720,62 900,26 1080,44 C1260,62 1380,26 1440,44 L1440,100 L0,100 Z;
+              M0,44 C180,26 360,62 540,44 C720,26 900,62 1080,44 C1260,26 1380,62 1440,44 L1440,100 L0,100 Z;
+              M0,44 C180,62 360,26 540,44 C720,62 900,26 1080,44 C1260,62 1380,26 1440,44 L1440,100 L0,100 Z"/>
   </path>
+
+  <!-- charcoal swell -->
+  <path fill="#232323" fill-opacity="0.75">
+    <animate attributeName="d" dur="9s" repeatCount="indefinite"
+      values="M0,54 C240,70 480,38 720,54 C960,70 1200,38 1440,54 L1440,100 L0,100 Z;
+              M0,54 C240,38 480,70 720,54 C960,38 1200,70 1440,54 L1440,100 L0,100 Z;
+              M0,54 C240,70 480,38 720,54 C960,70 1200,38 1440,54 L1440,100 L0,100 Z"/>
+  </path>
+
+  <!-- ink-to-silver swell -->
+  <path fill="url(#inkGrad)" fill-opacity="0.55">
+    <animate attributeName="d" dur="7s" repeatCount="indefinite"
+      values="M0,62 C180,78 360,46 540,62 C720,78 900,46 1080,62 C1260,78 1380,46 1440,62 L1440,100 L0,100 Z;
+              M0,62 C180,46 360,78 540,62 C720,46 900,78 1080,62 C1260,46 1380,78 1440,62 L1440,100 L0,100 Z;
+              M0,62 C180,78 360,46 540,62 C720,78 900,46 1080,62 C1260,78 1380,46 1440,62 L1440,100 L0,100 Z"/>
+  </path>
+
+  <!-- gold hairline crest -->
+  <path fill="none" stroke="url(#goldGrad)" stroke-width="1.5" stroke-opacity="0.75">
+    <animate attributeName="d" dur="6.5s" repeatCount="indefinite"
+      values="M0,66 C160,84 320,48 480,66 C640,84 800,48 960,66 C1120,84 1280,48 1440,66;
+              M0,66 C160,48 320,84 480,66 C640,48 800,84 960,66 C1120,48 1280,84 1440,66;
+              M0,66 C160,84 320,48 480,66 C640,84 800,48 960,66 C1120,84 1280,48 1440,66"/>
+  </path>
+
+  <!-- gold fill swell -->
   <path fill="url(#goldGrad)" fill-opacity="0.3">
-    <animate attributeName="d"
-      values="M0,54 C240,70 480,38 720,54 C960,70 1200,38 1440,54 L1440,80 L0,80 Z;
-              M0,54 C240,38 480,70 720,54 C960,38 1200,70 1440,54 L1440,80 L0,80 Z;
-              M0,54 C240,70 480,38 720,54 C960,70 1200,38 1440,54 L1440,80 L0,80 Z"
-      dur="6s" repeatCount="indefinite"/>
+    <animate attributeName="d" dur="5.5s" repeatCount="indefinite"
+      values="M0,72 C240,86 480,58 720,72 C960,86 1200,58 1440,72 L1440,100 L0,100 Z;
+              M0,72 C240,58 480,86 720,72 C960,58 1200,86 1440,72 L1440,100 L0,100 Z;
+              M0,72 C240,86 480,58 720,72 C960,86 1200,58 1440,72 L1440,100 L0,100 Z"/>
+  </path>
+
+  <!-- bone crest, fastest -->
+  <path fill="none" stroke="url(#boneGrad)" stroke-width="1" stroke-opacity="0.5">
+    <animate attributeName="d" dur="4.5s" repeatCount="indefinite"
+      values="M0,80 C180,92 360,68 540,80 C720,92 900,68 1080,80 C1260,92 1380,68 1440,80;
+              M0,80 C180,68 360,92 540,80 C720,68 900,92 1080,80 C1260,68 1380,92 1440,80;
+              M0,80 C180,92 360,68 540,80 C720,92 900,68 1080,80 C1260,92 1380,68 1440,80"/>
   </path>
 </svg>

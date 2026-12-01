@@ -14,7 +14,7 @@ Based in Lusaka, Zambia, studying Computer Engineering at Copperbelt University.
   <img src="https://readme-typing-svg.demolab.com?font=Noto+Serif+JP&weight=500&size=20&duration=3000&pause=1200&color=E8E2D4&center=true&vCenter=true&width=560&lines=Build;Break;Understand;Rebuild" alt="typing" />
 </p>
 
----
+<img src="assets/wave-separator.svg" width="100%" alt=""/>
 
 ## 一 · 取り組み — What I'm working on
 
@@ -44,7 +44,7 @@ Based in Lusaka, Zambia, studying Computer Engineering at Copperbelt University.
 - Chess on [chess.com/@whitney_theguy](https://chess.com/member/whitney_theguy)
 - CoD: Mobile
 
----
+<img src="assets/wave-separator.svg" width="100%" alt=""/>
 
 <!--STARTS_HERE_QUOTE-->
 <p align="center">
@@ -89,7 +89,7 @@ Based in Lusaka, Zambia, studying Computer Engineering at Copperbelt University.
 
 </details>
 
----
+<img src="assets/wave-separator.svg" width="100%" alt=""/>
 
 ## 四 · 連絡先 — Find me
 
@@ -110,7 +110,7 @@ Based in Lusaka, Zambia, studying Computer Engineering at Copperbelt University.
   <img src="https://komarev.com/ghpvc/?username=WhitneyTheByteWiz&style=flat-square&color=C9A44C&label=views"/>
 </p>
 
----
+<img src="assets/wave-separator.svg" width="100%" alt=""/>
 
 <p align="center">
   <img src="assets/footer.svg" width="100%" alt="footer"/>
