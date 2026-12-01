@@ -198,7 +198,7 @@ Native binaries · Windows internals · kernel debugging
 
 <!--STARTS_HERE_QUOTE-->
 <p align="center">
-  <i>「七転び八起き」 — Fall seven times, stand up eight.</i>
+  <i>「「滅びの道は善意で舗装されている」」 — The road to ruin is paved with good intentions.</i>
 </p>
 <!--ENDS_HERE_QUOTE-->
 
