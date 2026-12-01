@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 60" font-family="'Courier New', monospace">
+  <defs>
+    <linearGradient id="marqueeGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#B51A2B"/>
+      <stop offset="50%" stop-color="#FFA586"/>
+      <stop offset="100%" stop-color="#B51A2B"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="60" fill="#16162F"/>
+  <rect x="0" y="0" width="1200" height="2" fill="url(#marqueeGrad)" opacity="0.8"/>
+  <rect x="0" y="58" width="1200" height="2" fill="url(#marqueeGrad)" opacity="0.8"/>
+  <g>
+    <text y="38" font-size="20" font-weight="bold" fill="#FFA586" letter-spacing="3">
+      <tspan fill="#B51A2B">侍</tspan> WHITNEY • SYSTEMS • REVERSE ENGINEERING • EMBEDDED • BUILDING THINGS THAT SOLVE REAL PROBLEMS • <tspan fill="#B51A2B">侍</tspan> WHITNEY • SYSTEMS • REVERSE ENGINEERING • EMBEDDED • BUILDING THINGS THAT SOLVE REAL PROBLEMS •
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-1200 0" dur="20s" repeatCount="indefinite"/>
+    </text>
+  </g>
+</svg>

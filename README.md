@@ -5,7 +5,11 @@
 <h1 align="center">whitney</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Georgia&weight=600&size=22&duration=3000&pause=1000&color=FFA586&center=true&vCenter=true&width=600&lines=Computer+Engineer+in+the+making;Systems+explorer+by+curiosity;Building+things+that+solve+real+problems" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=22&duration=3000&pause=1000&color=FFA586&center=true&vCenter=true&width=600&lines=Computer+Engineer+in+the+making;Systems+explorer+by+curiosity;Building+things+that+solve+real+problems" alt="Typing SVG" />
+</p>
+
+<p align="center">
+  <img src="assets/marquee.svg" width="100%" alt="marquee"/>
 </p>
 
 <p align="center">
@@ -178,6 +182,25 @@ Native binaries · Windows internals · kernel debugging
   </tr>
 </table>
 
+```
++@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @+
+@@   ❮\/__-__\/❯  The blade is sharp because the mind   @@
+@@   ❮(|~o.o~|)❯  behind it never stopped sharpening    @@
+@@   ❮/ \`-'/ \❯                                       @@
+@@     _/`U'\_     '----------------------------'      @@
+@@    ( .   . )    | while( !(solved=try()) ) { keep  |  @@
+@@   / /     \ \   | going; }                          |  @@
+@@   \ |  ,  | /   '----------------------------'      @@
+@@    \|=====|/                                       @@
+@@     |_.^._|    Testing leads to failure             @@
+@@     | |"| |    and failure leads to understanding   @@
+@@     ( ) ( )                                       @@
+@@     |_| |_|   Build · Break · Understand · Rebuild  @@
+@@ _.-' _j L_ '-._                                    @@
+@@(___.'     '.___)                                   @@
++@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @+
+```
+
 ---
 
 <img src="assets/wave-separator.svg" width="100%" alt="wave separator"/>
@@ -249,3 +272,26 @@ Native binaries · Windows internals · kernel debugging
 - Zambia 🇿🇲 — the copper belt runs through my veins
 
 </details>
+
+---
+
+<p align="center">
+  <img src="https://github-readme-quotes.vercel.app/api?theme=merko&layout=centered&border=true&border_color=B51A2B&animation=grow_out_in&font=Architects+Daughter" alt="Random Quote" width="400"/>
+  <img src="https://readme-jokes.vercel.app/api?theme=merko&border=true&border_color=B51A2B" alt="Random Joke" width="400"/>
+</p>
+
+---
+
+<p align="center">
+  👀 𝕐 𝕌 𝕆 𝕃  𝕋 𝕎 𝔼  𝕄 𝔻 𝕆 𝔻 𝔼 👀
+</p>
+
+<p align="center">
+  ╚═════ 𝐈𝐓'𝐒 <a href="https://github.com/settings/appearance#gh-dark-mode-only"><b>𝐃𝐀𝐑𝐊⚫</b></a> | <a href="https://github.com/settings/appearance#gh-light-mode-only"><b>𝐁𝐑𝐈𝐆𝐇𝐓⚪</b></a> 𝐈𝐍 𝐇𝐄𝐑𝐄...
+</p>
+
+---
+
+<p align="center">
+  <img src="assets/footer.svg" width="100%" alt="footer"/>
+</p>
