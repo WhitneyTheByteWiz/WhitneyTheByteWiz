@@ -1,0 +1,283 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/WhitneyTheByteWiz/WhitneyTheByteWiz/main/assets/header-wave.svg" width="100%" alt="header wave"/>
+</p>
+
+<h1 align="center">Hey, I'm Whitney <img src="https://raw.githubusercontent.com/WhitneyTheByteWiz/WhitneyTheByteWiz/main/assets/wave.gif" width="32px"> <code>WhitneyTheByteWiz</code></h1>
+
+<p align="center">
+  <b>Computer Engineer in the making · Software developer by practice · Systems explorer by curiosity</b>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/📍_Lusaka,_Zambia-000?style=flat-square&color=2E86AB" />
+  <img src="https://img.shields.io/badge/🎓_Copperbelt_University-000?style=flat-square&color=2E86AB" />
+  <img src="https://img.shields.io/badge/💻_Computer_Engineering-000?style=flat-square&color=2E86AB" />
+</p>
+
+---
+
+### `whoami`
+
+```bash
+whitney@bytewiz:~$ cat /etc/passwd | grep whitney
+whitney:x:1000:1000:Whitney The Byte Wiz,,,:/home/whitney:/bin/zsh
+
+whitney@bytewiz:~$ cat interests.txt
+software_engineering
+reverse_engineering
+artificial_intelligence
+embedded_systems
+developer_tooling
+technical_writing
+open_source
+```
+
+---
+
+### `ls -la /current/focus/`
+
+| Area | What I'm Digging Into |
+|------|----------------------|
+| 🔬 **Reverse Engineering** | PE/ELF parsing, state machines, REA internals |
+| 🎨 **Motion Design** | GSAP, Framer Motion, motion.one, micro-interactions |
+| 🏠 **Local-First Software** | ElectricSQL, CRDTs, offline-capable architectures |
+| 🤖 **AI Development** | Agents, automation, MCP, tool-use |
+| ⚙️ **Systems Engineering** | Native binaries, Windows internals, kernel debugging |
+| ✍️ **Technical Design** | Typography, documentation, hand-drawn diagrams |
+
+---
+
+## 🛠️ My Toolbox
+
+### Languages
+![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+
+### Frontend & Backend
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![Entity Framework](https://img.shields.io/badge/Entity_Framework-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+![SignalR](https://img.shields.io/badge/SignalR-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![Zustand](https://img.shields.io/badge/Zustand-000?style=for-the-badge&logo=zustand&logoColor=white)
+
+### Embedded, Desktop & Systems
+![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
+![Electron](https://img.shields.io/badge/Electron-47848F?style=for-the-badge&logo=electron&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+
+### Reverse Engineering & Dev Tools
+![REA](https://img.shields.io/badge/REA-000?style=for-the-badge&logo=github&logoColor=white)
+![WinDbg](https://img.shields.io/badge/WinDbg-0078D4?style=for-the-badge&logo=windows&logoColor=white)
+![Ghidra](https://img.shields.io/badge/Ghidra-000?style=for-the-badge&logo=ghidra&logoColor=white)
+![x64dbg](https://img.shields.io/badge/x64dbg-000?style=for-the-badge&logo=x64dbg&logoColor=white)
+![OpenCode](https://img.shields.io/badge/OpenCode-000?style=for-the-badge&logo=opencode&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-000?style=for-the-badge&logo=modelcontextprotocol&logoColor=white)
+![KiCad](https://img.shields.io/badge/KiCad-314CB0?style=for-the-badge&logo=kicad&logoColor=white)
+
+---
+
+## 🚀 Things I've Built
+
+<div align="center">
+
+### 🔬 [REA — Reverse Engineering Assistant](https://github.com/morluto/rea)
+
+**Core Contributor** · `C#` `TypeScript` `MCP` · [![REA Stars](https://img.shields.io/github/stars/morluto/rea?style=flat-square&color=gold)](https://github.com/morluto/rea)
+
+> An agentic reverse-engineering system from app behavior down to native binaries.
+
+**My contributions:**
+- PE imports & IAT inspection tooling
+- MCP error remediation with Levenshtein-distance tool suggestions
+- Native binary analysis workflows
+
+---
+
+### 🌉 OpenCode Bridge
+
+**Founder / Lead Developer** · `Electron` `React` `TypeScript` `Cloudflare Tunnels`
+
+> Desktop app pairing mobile phones to OpenCode via QR codes and secure tunnels.
+
+- Mobile-to-desktop pairing via QR
+- Graphite & Amber design system (zero glassmorphism)
+- Automatic tunnel re-minting on disconnect
+- `powerSaveBlocker` for persistent connections
+
+*Private repository — ping me for a demo*
+
+---
+
+### 📡 RFID Student Attendance System
+
+**Full-Stack + Embedded** · `C#` `React` `ESP32` `SignalR` · [![CBU](https://img.shields.io/badge/Copperbelt_University-2E86AB?style=flat-square)](https://www.cbu.ac.zm)
+
+> IoT-based attendance for university environments — hardware to cloud.
+
+**Architecture:**
+```
+┌─────────────┐    RFID    ┌─────────────┐    SignalR    ┌─────────────┐
+│   ESP32     │ ─────────> │  ASP.NET    │ ───────────> │   React 18  │
+│  + RC522    │            │  Core 10    │              │   Frontend  │
+└─────────────┘            └─────────────┘              └─────────────┘
+                                                          ▲
+                                                          │ SQL Server
+                                                          │ (StudentAttendanceSystem)
+```
+
+- Offline demo mode (`VITE_MOCK=true`) for evaluation
+- Real-time updates via SignalR
+- Admin: `admin` / `Test@123`
+
+---
+
+### 📖 Diodes & Transistors: A Technical Reference
+
+**Technical Writing** · `Python` `LaTeX` `Matplotlib` `python-docx`
+
+> 15 chapters · ~161,000 words · 67 hand-drawn engineering figures
+
+- Custom LaTeX → MathML → OMML pipeline (live Word equations)
+- Matplotlib `path.sketch` for hand-drawn wobble on every line
+- Pen palette: black/blue/red technical drawing style
+- Two deliverables: 6-page CSE 310 assignment + full reference
+
+---
+
+### 🤖 Kai — Android Voice Assistant
+
+**Mobile AI** · `Kotlin` `Android` `ML Kit`
+
+> Voice-first assistant MVP — "Hey Kai" starts it all.
+
+- On-device intent recognition
+- Voice interaction workflows
+- Android system integration
+
+---
+
+### 🧾 SMARTClear (Concept)
+
+**AI + Document Verification** · Proposal for Zambia Revenue Authority
+
+> Exploring AI-powered document verification to reduce manual processing.
+
+---
+
+</div>
+
+---
+
+## 📊 GitHub Activity
+
+<div align="center">
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=WhitneyTheByteWiz&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=2E86AB&text_color=c9d1d9&icon_color=2E86AB&border_color=30363d)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=WhitneyTheByteWiz&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=2E86AB&text_color=c9d1d9&border_color=30363d)
+
+</div>
+
+<div align="center">
+
+![Contribution Snake](https://raw.githubusercontent.com/WhitneyTheByteWiz/WhitneyTheByteWiz/output/github-contribution-grid-snake.svg)
+
+</div>
+
+<div align="center">
+
+![Profile Views](https://komarev.com/ghpvc/?username=WhitneyTheByteWiz&style=flat-square&color=2E86AB&label=Profile+Views)
+
+</div>
+
+---
+
+## ✍️ Beyond Code: Technical Writing
+
+I enjoy the engineering behind explaining engineering.
+
+**Documentation toolkit:**
+- `python-docx` · `LaTeX` · `MathML/OMML` · `Markdown` · `Matplotlib`
+
+**Philosophy:**
+
+> *"Technical documentation should help someone understand something, not just prove that the author knows complicated words."*
+
+- 150k+ words of published technical content
+- Hand-drawn technical diagrams (no AI-generated charts)
+- Plain prose over textbook-perfect sentences
+
+---
+
+## 🎮 Off the Clock
+
+<div align="center">
+
+| ♟️ Chess | 🎮 Gaming | 📺 Anime & Manga | 🎧 Music |
+|----------|-----------|------------------|----------|
+| [@apotki](https://chess.com/@apotki) | CoD: Mobile on PC (GameLoop) | Blue Lock, Jujutsu Kaisen, Chainsaw Man | Gaming funk, folk, Zambian hip-hop (Macky 2) |
+
+</div>
+
+---
+
+## 🤝 Let's Connect
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-WhitneyTheByteWiz-181717?style=for-the-badge&logo=github)](https://github.com/WhitneyTheByteWiz)
+[![Email](https://img.shields.io/badge/Email-whitneyjrsyulikwa@gmail.com-D14836?style=for-the-badge&logo=gmail)](mailto:whitneyjrsyulikwa@gmail.com)
+[![Chess](https://img.shields.io/badge/Chess-@apotki-000?style=for-the-badge&logo=chessdotcom&logoColor=white)](https://chess.com/@apotki)
+[![X](https://img.shields.io/badge/X-@WhitneyTheByteWiz-000?style=for-the-badge&logo=x)](https://x.com/WhitneyTheByteWiz)
+
+</div>
+
+---
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/WhitneyTheByteWiz/WhitneyTheByteWiz/main/assets/footer-wave.svg" width="100%" alt="footer wave"/>
+</p>
+
+<p align="center">
+  <b>"The best code is boring. The best docs feel human. The best tools get out of your way."</b>
+</p>
+
+<p align="center">
+  <i>Building, breaking, understanding and rebuilding — one commit at a time.</i> 🚀
+</p>
+
+---
+
+<details>
+<summary><b>📈 This Week I Spent My Time On (WakaTime)</b></summary>
+
+<!--START_SECTION:waka-->
+```text
+No activity tracked yet
+```
+<!--END_SECTION:waka-->
+
+</details>
+
+<details>
+<summary><b>🎯 Current Learning Goals</b></summary>
+
+- [ ] Deepen PE/ELF parsing in REA
+- [ ] Build a motion design component library
+- [ ] Experiment with ElectricSQL + CRDTs
+- [ ] Write about Windows internals debugging
+- [ ] Contribute to OpenClaw ecosystem
+
+</details>
