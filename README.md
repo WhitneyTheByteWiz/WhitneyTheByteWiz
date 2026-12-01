@@ -47,6 +47,7 @@ Based in Lusaka, Zambia 🇿🇲, studying Computer Engineering at Copperbelt Un
 
 - ♟️ Chess on [chess.com/@whitney_theguy](https://chess.com/member/whitney_theguy) — Elo is temporary, blunders are forever 💀
 - 🎮 CoD: Mobile
+- 🪂 PUBG Mobile
 
 ---
 
