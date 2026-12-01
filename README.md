@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/WhitneyTheByteWiz/WhitneyTheByteWiz/main/assets/header-wave.svg" width="100%" alt="header wave"/>
+  <img src="assets/header-wave.svg" width="100%" alt="header wave"/>
 </p>
 
-<h1 align="center">Hey, I'm Whitney <img src="https://raw.githubusercontent.com/WhitneyTheByteWiz/WhitneyTheByteWiz/main/assets/wave.gif" width="32px"> <code>WhitneyTheByteWiz</code></h1>
+<h1 align="center">Hey, I'm Whitney 👋 <code>WhitneyTheByteWiz</code></h1>
 
 <p align="center">
   <b>Computer Engineer in the making · Software developer by practice · Systems explorer by curiosity</b>
@@ -192,7 +192,7 @@ open_source
 
 <div align="center">
 
-![Contribution Snake](https://raw.githubusercontent.com/WhitneyTheByteWiz/WhitneyTheByteWiz/output/github-contribution-grid-snake.svg)
+![Contribution Snake](dist/github-contribution-grid-snake.svg)
 
 </div>
 
@@ -247,7 +247,7 @@ I enjoy the engineering behind explaining engineering.
 ---
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/WhitneyTheByteWiz/WhitneyTheByteWiz/main/assets/footer-wave.svg" width="100%" alt="footer wave"/>
+  <img src="assets/footer-wave.svg" width="100%" alt="footer wave"/>
 </p>
 
 <p align="center">

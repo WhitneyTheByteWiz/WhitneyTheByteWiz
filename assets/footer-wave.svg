@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 120" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="footerWaveGradient" x1="0%" y1="100%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#F18F01;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#A23B72;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#2E86AB;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <path d="M0,56 C200,0 400,112 600,56 C800,0 1000,112 1200,56 C1400,0 1440,56 1440,56 L1440,0 L0,0 Z" fill="url(#footerWaveGradient)" opacity="0.9"/>
+</svg>
