@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" font-family="'Georgia', serif">
+  <defs>
+    <linearGradient id="footGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#541A2E"/>
+      <stop offset="50%" stop-color="#B51A2B"/>
+      <stop offset="100%" stop-color="#541A2E"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="120" fill="#16162F"/>
+  <path fill="url(#footGrad)" fill-opacity="0.5">
+    <animate attributeName="d"
+      values="M0,40 C150,80 300,10 450,40 C600,80 750,10 900,40 C1050,80 1150,10 1200,40 L1200,120 L0,120 Z;
+              M0,40 C150,10 300,80 450,40 C600,10 750,80 900,40 C1050,10 1150,80 1200,40 L1200,120 L0,120 Z;
+              M0,40 C150,80 300,10 450,40 C600,80 750,10 900,40 C1050,80 1150,10 1200,40 L1200,120 L0,120 Z"
+      dur="5s" repeatCount="indefinite"/>
+  </path>
+  <text x="600" y="55" text-anchor="middle" font-size="18" fill="#FFA586" letter-spacing="4">
+    ありがとうございました
+    <animate attributeName="opacity" values="0.6;1;0.6" dur="3s" repeatCount="indefinite"/>
+  </text>
+  <text x="600" y="85" text-anchor="middle" font-size="13" fill="#8892A8" letter-spacing="2">
+    thank you for scrolling — see you at the next commit
+    <animate attributeName="opacity" values="0;1" dur="1.5s" fill="freeze"/>
+  </text>
+</svg>
