@@ -28,6 +28,10 @@ Based in Lusaka, Zambia 🇿🇲, studying Computer Engineering at Copperbelt Un
 
 - **Embedded / IoT.** ⚡ ESP32 boards, KiCad PCBs that (somehow) work on the first try.
 
+<p align="center">
+  <img src="assets/stack-map.svg" width="860" alt="Technical stack map: C#/.NET, TypeScript, Python, React, reverse engineering, Windows internals, ESP32, KiCad, kernel debugging, MCP servers, AI agents, Git, GitHub Actions"/>
+</p>
+
 ---
 
 ## 二 · 読書 — Currently reading
