@@ -171,7 +171,7 @@ Native binaries · Windows internals · kernel debugging
     <th>🎧 Music</th>
   </tr>
   <tr>
-    <td><a href="https://chess.com/@apotki">@apotki</a></td>
+    <td><a href="https://chess.com/member/whitney_theguy">@whitney_theguy</a></td>
     <td>CoD: Mobile (PC)</td>
     <td>Blue Lock · JJK · CSM</td>
     <td>Macky 2 · Folk · Funk</td>
@@ -191,8 +191,8 @@ Native binaries · Windows internals · kernel debugging
   <a href="mailto:whitneyjrsyulikwa@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact-8B0000?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
-  <a href="https://chess.com/@apotki">
-    <img src="https://img.shields.io/badge/Chess-@apotki-C5A55A?style=for-the-badge&logo=chessdotcom&logoColor=black" alt="Chess"/>
+  <a href="https://chess.com/member/whitney_theguy">
+    <img src="https://img.shields.io/badge/Chess-@whitney_theguy-C5A55A?style=for-the-badge&logo=chessdotcom&logoColor=black" alt="Chess"/>
   </a>
   <a href="https://x.com/WhitneyTheByteWiz">
     <img src="https://img.shields.io/badge/X-@WhitneyTheByteWiz-000?style=for-the-badge&logo=x&logoColor=white" alt="X"/>
