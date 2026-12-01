@@ -88,16 +88,6 @@ Based in Lusaka, Zambia 🇿🇲, studying Computer Engineering at Copperbelt Un
 
 </details>
 
-<details>
-<summary><b>🎲 Random facts</b></summary>
-
-- First program: `10 PRINT "HELLO"; 20 GOTO 10` — an infinite loop, comedy gold at the time 💀
-- Built my first PCB (KiCad) — it worked first try and I've trusted nothing since
-- Wrote 161k words because the textbooks confused me first, so I wrote ones that didn't
-- Zambia 🇿🇲 — the copper belt runs through my veins
-
-</details>
-
 ---
 
 ## 四 · 連絡先 — Find me
