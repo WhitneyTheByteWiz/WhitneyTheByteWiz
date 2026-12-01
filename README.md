@@ -2,7 +2,7 @@
   <img src="assets/header-video.gif" width="100%" alt="header animation"/>
 </p>
 
-# whitney
+# wh1tn3y
 
 **65 contributions in the last year**
 
@@ -18,7 +18,7 @@ Computer engineer in the making, systems explorer by curiosity. I take things ap
 
 Most of my time goes into **reverse engineering** (PE/ELF parsing, state machines, REA internals), **systems work** (native binaries, Windows internals, kernel debugging), and **AI agents** (tool-use pipelines, MCP, automation).
 
-Based in Lusaka, Zambia 🇿🇲, studying Computer Engineering at Copperbelt University.
+Based in Lusaka, Zambia, studying Computer Engineering at Copperbelt University.
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Noto+Serif+JP&weight=500&size=20&duration=3000&pause=1200&color=E8E2D4&center=true&vCenter=true&width=560&lines=Build;Break;Understand;Rebuild" alt="typing" />
@@ -51,8 +51,8 @@ Based in Lusaka, Zambia 🇿🇲, studying Computer Engineering at Copperbelt Un
 
 ## 三 · 休憩 — Off the clock
 
-- ♟️ Chess on [chess.com/@whitney_theguy](https://chess.com/member/whitney_theguy)
-- 🎮 CoD: Mobile
+- Chess on [chess.com/@whitney_theguy](https://chess.com/member/whitney_theguy)
+- CoD: Mobile
 
 ---
 
@@ -65,7 +65,7 @@ Based in Lusaka, Zambia 🇿🇲, studying Computer Engineering at Copperbelt Un
 ---
 
 <details>
-<summary><b>🎯 Learning goals</b></summary>
+<summary><b>Learning goals</b></summary>
 
 - [ ] Deepen PE/ELF parsing in REA
 - [ ] Build a motion design component library
@@ -77,7 +77,7 @@ Based in Lusaka, Zambia 🇿🇲, studying Computer Engineering at Copperbelt Un
 </details>
 
 <details>
-<summary><b>🏆 Achievements</b></summary>
+<summary><b>Achievements</b></summary>
 
 <p align="center">
   <img src="https://github.githubassets.com/assets/pull-shark-default-8b04c2bd058e.png" width="52" alt="Pull Shark"/>
@@ -90,12 +90,12 @@ Based in Lusaka, Zambia 🇿🇲, studying Computer Engineering at Copperbelt Un
 </details>
 
 <details>
-<summary><b>💡 Random facts</b></summary>
+<summary><b>Random facts</b></summary>
 
 - First program: `10 PRINT "HELLO"; 20 GOTO 10`
 - Built my first PCB (KiCad) — it actually worked
 - Wrote 161k words because textbooks were confusing
-- Zambia 🇿🇲 — the copper belt runs through my veins
+- Zambia — the copper belt runs through my veins
 
 </details>
 
