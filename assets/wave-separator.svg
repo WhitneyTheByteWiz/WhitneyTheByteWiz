@@ -1,19 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 120" preserveAspectRatio="none">
   <defs>
     <linearGradient id="waveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#2E86AB">
-        <animate attributeName="stop-color" values="#2E86AB;#A23B72;#F18F01;#2E86AB" dur="8s" repeatCount="indefinite"/>
+      <stop offset="0%" stop-color="#8B0000">
+        <animate attributeName="stop-color" values="#8B0000;#C5A55A;#8B0000" dur="8s" repeatCount="indefinite"/>
       </stop>
-      <stop offset="50%" stop-color="#A23B72">
-        <animate attributeName="stop-color" values="#A23B72;#F18F01;#2E86AB;#A23B72" dur="8s" repeatCount="indefinite"/>
+      <stop offset="50%" stop-color="#C5A55A">
+        <animate attributeName="stop-color" values="#C5A55A;#8B0000;#C5A55A" dur="8s" repeatCount="indefinite"/>
       </stop>
-      <stop offset="100%" stop-color="#F18F01">
-        <animate attributeName="stop-color" values="#F18F01;#2E86AB;#A23B72;#F18F01" dur="8s" repeatCount="indefinite"/>
+      <stop offset="100%" stop-color="#6B0000">
+        <animate attributeName="stop-color" values="#6B0000;#8B0000;#6B0000" dur="8s" repeatCount="indefinite"/>
       </stop>
     </linearGradient>
   </defs>
   
-  <!-- Animated wave layers -->
   <path fill="url(#waveGrad)" fill-opacity="0.6">
     <animate attributeName="d" 
       values="M0,64 C120,120 240,8 360,64 C480,120 600,8 720,64 C840,120 960,8 1080,64 C1200,120 1320,8 1440,64 L1440,120 L0,120 Z;

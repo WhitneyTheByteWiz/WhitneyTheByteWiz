@@ -5,15 +5,15 @@
 <h1 align="center">whitney</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=2E86AB¢er=true&vCenter=true&width=600&lines=Computer+Engineer+in+the+making;Systems+explorer+by+curiosity;Building+things+that+solve+real+problems" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Georgia&weight=600&size=22&duration=3000&pause=1000&color=C5A55A&center=true&vCenter=true&width=600&lines=Computer+Engineer+in+the+making;Systems+explorer+by+curiosity;Building+things+that+solve+real+problems" alt="Typing SVG" />
 </p>
 
 <p align="center">
   <a href="https://github.com/WhitneyTheByteWiz">
-    <img src="https://img.shields.io/badge/📍_Lusaka,_Zambia-2E86AB?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location"/>
-    <img src="https://img.shields.io/badge/🎓_Copperbelt_University-A23B72?style=for-the-badge&logo=university&logoColor=white" alt="University"/>
-    <img src="https://img.shields.io/badge/💻_Computer_Engineering-F18F01?style=for-the-badge&logo=intel&logoColor=white" alt="Field"/>
-    <img src="https://img.shields.io/badge/🌙_UTC%2B2-2E86AB?style=for-the-badge&logo=clock&logoColor=white" alt="Timezone"/>
+    <img src="https://img.shields.io/badge/📍_Lusaka,_Zambia-8B0000?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location"/>
+    <img src="https://img.shields.io/badge/🎓_Copperbelt_University-C5A55A?style=for-the-badge&logo=university&logoColor=black" alt="University"/>
+    <img src="https://img.shields.io/badge/💻_Computer_Engineering-8B0000?style=for-the-badge&logo=intel&logoColor=white" alt="Field"/>
+    <img src="https://img.shields.io/badge/🌙_UTC%2B2-C5A55A?style=for-the-badge&logo=clock&logoColor=black" alt="Timezone"/>
   </a>
 </p>
 
@@ -104,13 +104,13 @@ Native binaries · Windows internals · kernel debugging
 ## 📊 GitHub Activity
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=WhitneyTheByteWiz&show_icons=true&theme=transparent&hide_border=true&title_color=2E86AB&icon_color=2E86AB&text_color=c9d1d9&ring_color=F18F01" alt="GitHub Stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=WhitneyTheByteWiz&layout=donut&theme=transparent&hide_border=true&title_color=2E86AB&text_color=c9d1d9&ring_color=F18F01" alt="Top Languages"/>
-  <img height="170" src="https://streak-stats.demolab.com?user=WhitneyTheByteWiz&theme=transparent&hide_border=true&ring=F18F01&fire=F18F01&currStreakLabel=2E86AB&sideLabels=c9d1d9" alt="GitHub Streak"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=WhitneyTheByteWiz&show_icons=true&theme=transparent&hide_border=true&title_color=C5A55A&icon_color=8B0000&text_color=c9c9c9&ring_color=8B0000&bg_color=0a0a0a" alt="GitHub Stats"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=WhitneyTheByteWiz&layout=donut&theme=transparent&hide_border=true&title_color=C5A55A&text_color=c9c9c9&ring_color=8B0000&bg_color=0a0a0a" alt="Top Languages"/>
+  <img height="170" src="https://streak-stats.demolab.com?user=WhitneyTheByteWiz&theme=transparent&hide_border=true&ring=8B0000&fire=8B0000&currStreakLabel=C5A55A&sideLabels=c9c9c9&background=0a0a0a" alt="GitHub Streak"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=WhitneyTheByteWiz&theme=transparent&hide_border=true&color=2E86AB&bg_color=0d1117&line=F18F01&point=A23B72&height=200&width=800" alt="Activity Graph" width="800"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=WhitneyTheByteWiz&theme=transparent&hide_border=true&color=C5A55A&bg_color=0a0a0a&line=8B0000&point=C5A55A&height=200&width=800" alt="Activity Graph" width="800"/>
 </p>
 
 <p align="center">
@@ -118,9 +118,9 @@ Native binaries · Windows internals · kernel debugging
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=WhitneyTheByteWiz&style=for-the-badge&color=2E86AB&label=Profile+Views"/>
-  <img src="https://img.shields.io/github/followers/WhitneyTheByteWiz?style=for-the-badge&color=A23B72"/>
-  <img src="https://img.shields.io/github/stars/WhitneyTheByteWiz?style=for-the-badge&color=F18F01"/>
+  <img src="https://komarev.com/ghpvc/?username=WhitneyTheByteWiz&style=for-the-badge&color=8B0000&label=Profile+Views"/>
+  <img src="https://img.shields.io/github/followers/WhitneyTheByteWiz?style=for-the-badge&color=C5A55A"/>
+  <img src="https://img.shields.io/github/stars/WhitneyTheByteWiz?style=for-the-badge&color=8B0000"/>
 </p>
 
 ---
@@ -189,10 +189,10 @@ Native binaries · Windows internals · kernel debugging
     <img src="https://img.shields.io/badge/GitHub-WhitneyTheByteWiz-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
   <a href="mailto:whitneyjrsyulikwa@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+    <img src="https://img.shields.io/badge/Email-Contact-8B0000?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
   <a href="https://chess.com/@apotki">
-    <img src="https://img.shields.io/badge/Chess-@apotki-000?style=for-the-badge&logo=chessdotcom&logoColor=white" alt="Chess"/>
+    <img src="https://img.shields.io/badge/Chess-@apotki-C5A55A?style=for-the-badge&logo=chessdotcom&logoColor=black" alt="Chess"/>
   </a>
   <a href="https://x.com/WhitneyTheByteWiz">
     <img src="https://img.shields.io/badge/X-@WhitneyTheByteWiz-000?style=for-the-badge&logo=x&logoColor=white" alt="X"/>
@@ -210,7 +210,7 @@ Native binaries · Windows internals · kernel debugging
 </p>
 
 <p align="center">
-  <i>Building, breaking, understanding, rebuilding — one commit at a time.</i> 🚀
+  <i>Building, breaking, understanding, rebuilding — one commit at a time.</i> ⚔️
 </p>
 
 ---
