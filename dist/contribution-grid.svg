@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="851" height="179" viewBox="0 0 851 179" font-family="'Noto Serif JP', Georgia, serif">
 <rect width="851" height="179" fill="#0D0D0D" rx="8"/>
 <rect x="6" y="6" width="839" height="167" fill="none" stroke="#C9A44C" stroke-width="1" opacity="0.35" rx="6"/>
-<text x="44" y="18" font-size="12" fill="#E8E2D4" letter-spacing="3">貢献 · 57 contributions</text>
+<text x="44" y="18" font-size="12" fill="#E8E2D4" letter-spacing="3">貢献 · 65 contributions</text>
 <text x="36" y="53" font-size="9" fill="#6A6A6A" text-anchor="end">Mon</text>
 <text x="36" y="83" font-size="9" fill="#6A6A6A" text-anchor="end">Wed</text>
 <text x="36" y="113" font-size="9" fill="#6A6A6A" text-anchor="end">Fri</text>
@@ -363,8 +363,8 @@
 <rect x="764" y="118" width="12" height="12" fill="#1F1F1F" rx="2.5"/>
 <rect x="779" y="28" width="12" height="12" fill="#1F1F1F" rx="2.5"/>
 <rect x="779" y="43" width="12" height="12" fill="#1F1F1F" rx="2.5"/>
-<rect x="779" y="58" width="12" height="12" fill="#1F1F1F" rx="2.5"/>
-<rect x="779" y="73" width="12" height="12" fill="#1F1F1F" rx="2.5"/>
+<rect x="779" y="58" width="12" height="12" fill="#6A6A6A" rx="2.5"/>
+<rect x="779" y="73" width="12" height="12" fill="#3A3A3A" rx="2.5"/>
 <rect x="779" y="88" width="12" height="12" fill="#1F1F1F" rx="2.5"/>
 <rect x="779" y="103" width="12" height="12" fill="#1F1F1F" rx="2.5"/>
 <rect x="779" y="118" width="12" height="12" fill="#1F1F1F" rx="2.5"/>
@@ -372,7 +372,7 @@
 <rect x="794" y="43" width="12" height="12" fill="#1F1F1F" rx="2.5"/>
 <rect x="794" y="58" width="12" height="12" fill="#1F1F1F" rx="2.5"/>
 <rect x="794" y="73" width="12" height="12" fill="#1F1F1F" rx="2.5"/>
-<rect x="794" y="88" width="12" height="12" fill="#1F1F1F" rx="2.5"/>
+<rect x="794" y="88" width="12" height="12" fill="#3A3A3A" rx="2.5"/>
 <rect x="794" y="103" width="12" height="12" fill="#3A3A3A" rx="2.5"/>
 <rect x="794" y="118" width="12" height="12" fill="#1F1F1F" rx="2.5"/>
 <rect x="809" y="28" width="12" height="12" fill="#1F1F1F" rx="2.5"/>

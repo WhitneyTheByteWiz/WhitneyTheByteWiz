@@ -4,14 +4,20 @@
 
 # whitney
 
+**65 contributions in the last year**
+
+<p align="center">
+  <img src="dist/contribution-grid.svg" alt="Contribution graph" width="100%"/>
+</p>
+
 Computer engineer in the making, systems explorer by curiosity. I take things apart until I understand them — binaries, protocols, assumptions — then build something that proves I actually do.
 
-Most of my time goes into **reverse engineering** (PE/ELF parsing, state machines, REA internals), **systems work** (native binaries, Windows internals, kernel debugging), and **AI agents** (tool-use pipelines, MCP, automation). I also write technical material — 161k+ words published so far, mostly because the textbooks confused me first.
+Most of my time goes into **reverse engineering** (PE/ELF parsing, state machines, REA internals), **systems work** (native binaries, Windows internals, kernel debugging), and **AI agents** (tool-use pipelines, MCP, automation).
 
 Based in Lusaka, Zambia 🇿🇲, studying Computer Engineering at Copperbelt University.
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Noto+Serif+JP&weight=500&size=20&duration=3000&pause=1200&color=E8E2D4center=true&vCenter=true&width=560&lines=Build;Break;Understand;Rebuild" alt="typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=Noto+Serif+JP&weight=500&size=20&duration=3000&pause=1200&color=E8E2D4&center=true&vCenter=true&width=560&lines=Build;Break;Understand;Rebuild" alt="typing" />
 </p>
 
 ---
@@ -23,8 +29,6 @@ Based in Lusaka, Zambia 🇿🇲, studying Computer Engineering at Copperbelt Un
 - **Systems internals.** Windows debugging, native binaries, the layer where the abstraction stops being convenient and starts being true.
 
 - **AI agents and tooling.** MCP servers, tool-use pipelines, automation that does real work rather than demo work.
-
-- **Technical writing.** Hand-drawn diagrams, LaTeX/OMML, and long-form explanations of things I wish someone had written for me.
 
 - **Embedded / IoT.** ESP32 boards, KiCad PCBs that (somehow) work on the first try.
 
