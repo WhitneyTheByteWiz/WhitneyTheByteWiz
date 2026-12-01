@@ -19,41 +19,48 @@
 
 ### `whoami`
 
-```bash
-whitney@bytewiz:~$ whoami
+```powershell
+PS C:\Users\coffin> whoami
 whitney
 
-whitney@bytewiz:~$ cat /etc/os-release
-PRETTY_NAME="Arch Linux"
-NAME="Arch Linux"
-VERSION_ID="rolling"
-ID=arch
-HOME_URL="https://archlinux.org/"
+PS C:\Users\coffin> systeminfo /fo list | findstr /B /C:"OS Name" /C:"OS Version"
+OS Name:           Microsoft Windows 11 Pro
+OS Version:        10.0.26100 N/A Build 26100
 
-whitney@bytewiz:~$ cat /proc/version
-Linux version 6.11.5-arch1-1 (linux@archlinux) #1 SMP PREEMPT_DYNAMIC
+PS C:\Users\coffin> $PSVersionTable
+Name                           Value
+----                           -----
+PSVersion                      7.6.9
+PSEdition                      Core
+GitCommitId                    7.6.9
+OS                             Microsoft Windows 11 Pro
+Platform                       Win32NT
+PSCompatibleVersions           {1.0, 2.0, 3.0, 4.0...}
 
-whitney@bytewiz:~$ cat ~/.config/profile
-username=whitney
-host=bytewiz
-shell=/bin/zsh
-editor=nvim
-wm=hyprland
-distro=arch
-uptime=∞
+PS C:\Users\coffin> $env:SHELL
+C:\Program Files\PowerShell\7\pwsh.exe
 
-whitney@bytewiz:~$ cat interests.txt | column
-software_engineering    reverse_engineering     artificial_intelligence
-embedded_systems        developer_tooling       technical_writing
-open_source             formal_verification     systems_programming
-rust_internals          kernel_debugging        compiler_design
+PS C:\Users\coffin> $env:EDITOR
+code
 
-whitney@bytewiz:~$ ps aux | grep -E "(code|debug|build|learn)" | head -5
-whitney   1247  2.3  1.2  REA-contrib      PE/IAT parsing + Levenshtein MCP
-whitney   1892  1.8  0.9  OpenCode-Bridge  Electron + Cloudflare tunnels
-whitney   2156  3.1  2.1  RFID-Attendance  ESP32 + ASP.NET Core + SignalR
-whitney   3001  0.7  4.2  Diodes-Ref       161k words, 67 hand-drawn figs
-whitney   4023  1.1  0.5  Kai-Assistant    Kotlin + ML Kit voice MVP
+PS C:\Users\coffin> cat interests.txt
+software_engineering
+reverse_engineering
+artificial_intelligence
+embedded_systems
+developer_tooling
+technical_writing
+open_source
+
+PS C:\Users\coffin> Get-Process | Where-Object {$_.ProcessName -match "code|devenv|pwsh|opencode"} | Select-Object Id, ProcessName, CPU, WS -First 5
+
+Id    ProcessName     CPU      WS(MB)
+--    -----------     ---      ------
+1247  pwsh            2.3       145
+1892  Code            1.8       420
+2156  opencode        3.1       890
+3001  dotnet          0.7       210
+4023  MSBuild         1.1       180
 ```
 
 ---
