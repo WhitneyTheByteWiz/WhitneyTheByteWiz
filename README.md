@@ -1,5 +1,5 @@
 <p align="center">
-  <video src="assets/header-video.mp4" width="100%" autoplay loop muted playsinline></video>
+  <img src="assets/header-video.gif" width="100%" alt="header animation"/>
 </p>
 
 <h1 align="center">whitney</h1>
