@@ -4,27 +4,29 @@
 
 # wh1tn3y
 
-Computer engineer in the making, systems explorer by curiosity. I take things apart until I understand them — binaries, protocols, assumptions — then build something that proves I actually do.
+Computer engineer in the making, systems explorer by curiosity. I take things apart until I understand them — binaries, protocols, assumptions — then build something that proves I actually do. 🗿
 
-Most of my time goes into **reverse engineering** (PE/ELF parsing, state machines, REA internals), **systems work** (native binaries, Windows internals, kernel debugging), and **AI agents** (tool-use pipelines, MCP, automation).
+Most of my time goes into **reverse engineering** (PE/ELF parsing, state machines, REA internals), **systems work** (native binaries, Windows internals, kernel debugging), and **AI agents** (tool-use pipelines, MCP, automation). If it has layers, I'm already in there 💀
 
-Based in Lusaka, Zambia, studying Computer Engineering at Copperbelt University.
+Based in Lusaka, Zambia 🇿🇲, studying Computer Engineering at Copperbelt University.
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Noto+Serif+JP&weight=500&size=20&duration=3000&pause=1200&color=E8E2D4&center=true&vCenter=true&width=560&lines=Build;Break;Understand;Rebuild" alt="typing" />
+  <img src="assets/cycle.svg" width="640" alt="Build, Break, Understand, Rebuild"/>
 </p>
+
+---
 
 <img src="assets/wave-separator.svg" width="100%" alt=""/>
 
 ## 一 · 取り組み — What I'm working on
 
-- **Agentic reverse engineering.** Digging into REA internals — state machines, PE/ELF parsing, the plumbing that lets an agent reason about a binary instead of guessing at it.
+- **Agentic reverse engineering.** 👁️ Digging into REA internals — state machines, PE/ELF parsing, the plumbing that lets an agent reason about a binary instead of guessing at it.
 
-- **Systems internals.** Windows debugging, native binaries, the layer where the abstraction stops being convenient and starts being true.
+- **Systems internals.** 🕳️ Windows debugging, native binaries, the layer where the abstraction stops being convenient and starts being true.
 
-- **AI agents and tooling.** MCP servers, tool-use pipelines, automation that does real work rather than demo work.
+- **AI agents and tooling.** 👾 MCP servers, tool-use pipelines, automation that does real work rather than demo work.
 
-- **Embedded / IoT.** ESP32 boards, KiCad PCBs that (somehow) work on the first try.
+- **Embedded / IoT.** ⚡ ESP32 boards, KiCad PCBs that (somehow) work on the first try.
 
 ---
 
@@ -37,14 +39,16 @@ Based in Lusaka, Zambia, studying Computer Engineering at Copperbelt University.
 | SICP | Abelson & Sussman | ████░░░░░░░░░░░░ 30% |
 | Data-Intensive Applications | Martin Kleppmann | ░░░░░░░░░░░░░░░░ 0% |
 
+*the Kleppmann book has been at 0% for a while and is judging me from across the room 📜*
+
 ---
 
 ## 三 · 休憩 — Off the clock
 
-- Chess on [chess.com/@whitney_theguy](https://chess.com/member/whitney_theguy)
-- CoD: Mobile
+- ♟️ Chess on [chess.com/@whitney_theguy](https://chess.com/member/whitney_theguy) — Elo is temporary, blunders are forever 💀
+- 🎮 CoD: Mobile
 
-<img src="assets/wave-separator.svg" width="100%" alt=""/>
+---
 
 <!--STARTS_HERE_QUOTE-->
 <p align="center">
@@ -55,7 +59,7 @@ Based in Lusaka, Zambia, studying Computer Engineering at Copperbelt University.
 ---
 
 <details>
-<summary><b>Learning goals</b></summary>
+<summary><b>🗺️ Learning goals</b></summary>
 
 - [ ] Deepen PE/ELF parsing in REA
 - [ ] Build a motion design component library
@@ -67,7 +71,7 @@ Based in Lusaka, Zambia, studying Computer Engineering at Copperbelt University.
 </details>
 
 <details>
-<summary><b>Achievements</b></summary>
+<summary><b>🎖️ Achievements</b></summary>
 
 <p align="center">
   <img src="https://github.githubassets.com/assets/pull-shark-default-8b04c2bd058e.png" width="52" alt="Pull Shark"/>
@@ -80,16 +84,16 @@ Based in Lusaka, Zambia, studying Computer Engineering at Copperbelt University.
 </details>
 
 <details>
-<summary><b>Random facts</b></summary>
+<summary><b>🎲 Random facts</b></summary>
 
-- First program: `10 PRINT "HELLO"; 20 GOTO 10`
-- Built my first PCB (KiCad) — it actually worked
-- Wrote 161k words because textbooks were confusing
-- Zambia — the copper belt runs through my veins
+- First program: `10 PRINT "HELLO"; 20 GOTO 10` — an infinite loop, comedy gold at the time 💀
+- Built my first PCB (KiCad) — it worked first try and I've trusted nothing since
+- Wrote 161k words because the textbooks confused me first, so I wrote ones that didn't
+- Zambia 🇿🇲 — the copper belt runs through my veins
 
 </details>
 
-<img src="assets/wave-separator.svg" width="100%" alt=""/>
+---
 
 ## 四 · 連絡先 — Find me
 
@@ -110,11 +114,10 @@ Based in Lusaka, Zambia, studying Computer Engineering at Copperbelt University.
   <img src="https://komarev.com/ghpvc/?username=WhitneyTheByteWiz&style=flat-square&color=C9A44C&label=views"/>
 </p>
 
+---
+
 <img src="assets/wave-separator.svg" width="100%" alt=""/>
 
 <p align="center">
   <img src="assets/footer.svg" width="100%" alt="footer"/>
 </p>
-
-<style>.hvt:hover{color:#C9A44C}</style>
-<span class="hvt" onmouseover="this.style.color='red'" style="color:#00FF00">HVRTEST</span>
