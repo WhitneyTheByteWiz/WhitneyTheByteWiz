@@ -1,39 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 120" preserveAspectRatio="none">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 80" preserveAspectRatio="none">
   <defs>
-    <linearGradient id="waveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#B51A2B">
-        <animate attributeName="stop-color" values="#B51A2B;#FFA586;#B51A2B" dur="8s" repeatCount="indefinite"/>
-      </stop>
-      <stop offset="50%" stop-color="#FFA586">
-        <animate attributeName="stop-color" values="#FFA586;#B51A2B;#FFA586" dur="8s" repeatCount="indefinite"/>
-      </stop>
-      <stop offset="100%" stop-color="#541A2E">
-        <animate attributeName="stop-color" values="#541A2E;#B51A2B;#541A2E" dur="8s" repeatCount="indefinite"/>
-      </stop>
+    <linearGradient id="mistGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2A2136"/>
+      <stop offset="50%" stop-color="#5A4A6E"/>
+      <stop offset="100%" stop-color="#2A2136"/>
     </linearGradient>
   </defs>
-  
-  <path fill="url(#waveGrad)" fill-opacity="0.6">
-    <animate attributeName="d" 
-      values="M0,64 C120,120 240,8 360,64 C480,120 600,8 720,64 C840,120 960,8 1080,64 C1200,120 1320,8 1440,64 L1440,120 L0,120 Z;
-              M0,64 C120,8 240,120 360,64 C480,8 600,120 720,64 C840,8 960,120 1080,64 C1200,8 1320,120 1440,64 L1440,120 L0,120 Z;
-              M0,64 C120,120 240,8 360,64 C480,120 600,8 720,64 C840,120 960,8 1080,64 C1200,120 1320,8 1440,64 L1440,120 L0,120 Z"
+  <path fill="url(#mistGrad)" fill-opacity="0.5">
+    <animate attributeName="d"
+      values="M0,40 C180,60 360,20 540,40 C720,60 900,20 1080,40 C1260,60 1380,20 1440,40 L1440,80 L0,80 Z;
+              M0,40 C180,20 360,60 540,40 C720,20 900,60 1080,40 C1260,20 1380,60 1440,40 L1440,80 L0,80 Z;
+              M0,40 C180,60 360,20 540,40 C720,60 900,20 1080,40 C1260,60 1380,20 1440,40 L1440,80 L0,80 Z"
+      dur="8s" repeatCount="indefinite"/>
+  </path>
+  <path fill="#C4285C" fill-opacity="0.18">
+    <animate attributeName="d"
+      values="M0,52 C240,68 480,36 720,52 C960,68 1200,36 1440,52 L1440,80 L0,80 Z;
+              M0,52 C240,36 480,68 720,52 C960,36 1200,68 1440,52 L1440,80 L0,80 Z;
+              M0,52 C240,68 480,36 720,52 C960,68 1200,36 1440,52 L1440,80 L0,80 Z"
       dur="6s" repeatCount="indefinite"/>
-  </path>
-  
-  <path fill="url(#waveGrad)" fill-opacity="0.4">
-    <animate attributeName="d" 
-      values="M0,80 C120,40 240,120 360,80 C480,40 600,120 720,80 C840,40 960,120 1080,80 C1200,40 1320,120 1440,80 L1440,120 L0,120 Z;
-              M0,80 C120,120 240,40 360,80 C480,120 600,40 720,80 C840,120 960,40 1080,80 C1200,120 1320,40 1440,80 L1440,120 L0,120 Z;
-              M0,80 C120,40 240,120 360,80 C480,40 600,120 720,80 C840,40 960,120 1080,80 C1200,40 1320,120 1440,80 L1440,120 L0,120 Z"
-      dur="4s" repeatCount="indefinite"/>
-  </path>
-  
-  <path fill="url(#waveGrad)" fill-opacity="0.3">
-    <animate attributeName="d" 
-      values="M0,96 C160,60 320,132 480,96 C640,60 800,132 960,96 C1120,60 1280,132 1440,96 L1440,120 L0,120 Z;
-              M0,96 C160,132 320,60 480,96 C640,132 800,60 960,96 C1120,132 1280,60 1440,96 L1440,120 L0,120 Z;
-              M0,96 C160,60 320,132 480,96 C640,60 800,132 960,96 C1120,60 1280,132 1440,96 L1440,120 L0,120 Z"
-      dur="5s" repeatCount="indefinite"/>
   </path>
 </svg>
