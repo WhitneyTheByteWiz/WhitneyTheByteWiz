@@ -118,11 +118,11 @@ whitney   4023  1.1  0.5  Kai-Assistant    Kotlin + ML Kit voice MVP
 
 ### 🔬 [REA — Reverse Engineering Assistant](https://github.com/morluto/rea)
 
-**Core Contributor** · `C#` `TypeScript` `MCP` · [![REA Stars](https://img.shields.io/github/stars/morluto/rea?style=flat-square&color=gold)](https://github.com/morluto/rea) · [![REA Forks](https://img.shields.io/github/forks/morluto/rea?style=flat-square&color=silver)](https://github.com/morluto/rea)
+**Contributor (PR not merged)** · `C#` `TypeScript` `MCP` · [![REA Stars](https://img.shields.io/github/stars/morluto/rea?style=flat-square&color=gold)](https://github.com/morluto/rea)
 
 > An agentic reverse-engineering system from app behavior down to native binaries.
 
-**My contributions:**
+**Work submitted (unmerged):**
 - PE imports & IAT inspection tooling
 - MCP error remediation with Levenshtein-distance tool suggestions
 - Native binary analysis workflows
