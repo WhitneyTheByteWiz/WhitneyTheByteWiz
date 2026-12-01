@@ -7,6 +7,10 @@
 **65 contributions in the last year**
 
 <p align="center">
+  <img src="dist/github-contribution-grid-snake.svg" alt="Snake eating the contribution graph" width="100%"/>
+</p>
+
+<p align="center">
   <img src="dist/contribution-grid.svg" alt="Contribution graph" width="100%"/>
 </p>
 
@@ -22,7 +26,7 @@ Based in Lusaka, Zambia 🇿🇲, studying Computer Engineering at Copperbelt Un
 
 ---
 
-## 🗡️ What I'm working on
+## 一 · 取り組み — What I'm working on
 
 - **Agentic reverse engineering.** Digging into REA internals — state machines, PE/ELF parsing, the plumbing that lets an agent reason about a binary instead of guessing at it.
 
@@ -34,7 +38,7 @@ Based in Lusaka, Zambia 🇿🇲, studying Computer Engineering at Copperbelt Un
 
 ---
 
-## 📚 Currently reading
+## 二 · 読書 — Currently reading
 
 | Book | Author | Progress |
 |------|--------|----------|
@@ -45,26 +49,10 @@ Based in Lusaka, Zambia 🇿🇲, studying Computer Engineering at Copperbelt Un
 
 ---
 
-## ⚔️ Off the clock
+## 三 · 休憩 — Off the clock
 
 - ♟️ Chess on [chess.com/@whitney_theguy](https://chess.com/member/whitney_theguy)
-- 🎮 CoD: Mobile (on PC, yes really)
-- 📺 Blue Lock · Jujutsu Kaisen · Chainsaw Man
-- 🎧 Macky 2 · folk · funk
-
----
-
-## 📖 Words from the trenches
-
-> "The LORD is my rock, my fortress and my deliverer." — Psalm 18:2
-
-> "Even though I walk through the valley of the shadow of death, I will fear no evil, for you are with me." — Psalm 23:4
-
-> "Be strong and courageous. Do not be afraid; do not be discouraged." — Joshua 1:9
-
-> "I can do all this through him who gives me strength." — Philippians 4:13
-
-> "Greater love has no one than this: to lay down one's life for one's friends." — John 15:13
+- 🎮 CoD: Mobile
 
 ---
 
@@ -113,7 +101,7 @@ Based in Lusaka, Zambia 🇿🇲, studying Computer Engineering at Copperbelt Un
 
 ---
 
-## ✉️ Find me
+## 四 · 連絡先 — Find me
 
 <a href="https://github.com/WhitneyTheByteWiz">
   <img src="https://img.shields.io/badge/GitHub-WhitneyTheByteWiz-1F1F1F?style=flat-square&logo=github&logoColor=E8E2D4" alt="GitHub"/>
