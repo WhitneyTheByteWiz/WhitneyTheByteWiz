@@ -57,7 +57,7 @@ Based in Lusaka, Zambia 🇿🇲, studying Computer Engineering at Copperbelt Un
 
 <!--STARTS_HERE_QUOTE-->
 <p align="center">
-  <i>「七転び八起き」 — Fall seven times, stand up eight.</i>
+  <i>「「静けさは力なり」」 — Stillness is strength.</i>
 </p>
 <!--ENDS_HERE_QUOTE-->
 
