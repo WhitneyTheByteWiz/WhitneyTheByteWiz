@@ -57,7 +57,7 @@ Based in Lusaka, Zambia 🇿🇲, studying Computer Engineering at Copperbelt Un
 
 <!--STARTS_HERE_QUOTE-->
 <p align="center">
-  <i>「「千里の道も一歩から」」 — A journey of a thousand miles begins with a single step.</i>
+  <i>「「滅びの道は善意で舗装されている」」 — The road to ruin is paved with good intentions.</i>
 </p>
 <!--ENDS_HERE_QUOTE-->
 
