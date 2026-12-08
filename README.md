@@ -2,8 +2,7 @@
   <img src="assets/header-video.gif" width="100%" alt="header animation"/>
 </p>
 
-# Jay>
-
+# Jay[<.>_<.>]
 Most of my time goes into **reverse engineering** (PE/ELF parsing, state machines, REA internals), **systems work** (native binaries, Windows internals, kernel debugging), and **AI agents** (tool-use pipelines, MCP, automation). 
 
 
