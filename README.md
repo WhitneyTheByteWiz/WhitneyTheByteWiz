@@ -5,6 +5,7 @@
 # whitney jr
 
 Computer Engineer in the making🗿.
+
 Most of my time goes into **reverse engineering** (PE/ELF parsing, state machines, REA internals), **systems work** (native binaries, Windows internals, kernel debugging), and **AI agents** (tool-use pipelines, MCP, automation). 
 
 <p align="center">
@@ -32,14 +33,14 @@ Most of my time goes into **reverse engineering** (PE/ELF parsing, state machine
 
 <!--STARTS_HERE_QUOTE-->
 <p align="center">
-  <i>「「滅びの道は善意で舗装されている」」 >> The road to ruin is paved with good intentions.</i>
+  <i> "滅びの道は善意で舗装されている" >> The road to ruin is paved with good intentions.</i>
 </p>
 <!--ENDS_HERE_QUOTE-->
 
 ---
 
 <details>
-<summary><b>🎖️ Achievements</b></summary>
+<summary><b>🎖️Achievements</b></summary>
 
 <p align="center">
   <img src="https://github.githubassets.com/assets/pull-shark-default-8b04c2bd058e.png" width="52" alt="Pull Shark"/>
@@ -61,8 +62,7 @@ Most of my time goes into **reverse engineering** (PE/ELF parsing, state machine
 <a href="mailto:whitneyjrsyulikwa@gmail.com">
   <img src="https://img.shields.io/badge/Email-get%20in%20touch-C9A44C?style=flat-square&logo=gmail&logoColor=E8E2D4" alt="Email"/>
 </a>
-<a href="https://x.com/WhitneyTheByteWiz">
-  <img src="https://img.shields.io/badge/X-WhitneyTheByteWiz-1F1F1F?style=flat-square&logo=x&logoColor=E8E2D4" alt="X"/>
+
 </a>
 <a href="https://chess.com/member/whitney_theguy">
   <img src="https://img.shields.io/badge/chess.com-whitney__theguy-8A8A8A?style=flat-square&logo=chessdotcom&logoColor=0D0D0D" alt="Chess"/>
