@@ -2,11 +2,10 @@
   <img src="assets/header-video.gif" width="100%" alt="header animation"/>
 </p>
 
-# whitney jr
-
-Computer Engineer in the making🗿.
+# Jay>
 
 Most of my time goes into **reverse engineering** (PE/ELF parsing, state machines, REA internals), **systems work** (native binaries, Windows internals, kernel debugging), and **AI agents** (tool-use pipelines, MCP, automation). 
+
 
 <p align="center">
   <img src="assets/cycle.svg" width="640" alt="Build, Break, Understand, Rebuild"/>
