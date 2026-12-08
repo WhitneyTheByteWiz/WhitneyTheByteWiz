@@ -2,13 +2,10 @@
   <img src="assets/header-video.gif" width="100%" alt="header animation"/>
 </p>
 
-# wh1tn3y
+# whitney jr
 
-Computer engineer in the making, systems explorer by curiosity. I take things apart until I understand them — binaries, protocols, assumptions — then build something that proves I actually do. 🗿
-
-Most of my time goes into **reverse engineering** (PE/ELF parsing, state machines, REA internals), **systems work** (native binaries, Windows internals, kernel debugging), and **AI agents** (tool-use pipelines, MCP, automation). If it has layers, I'm already in there 💀
-
-Based in Lusaka, Zambia 🇿🇲, studying Computer Engineering at Copperbelt University.
+Computer Engineer in the making🗿.
+Most of my time goes into **reverse engineering** (PE/ELF parsing, state machines, REA internals), **systems work** (native binaries, Windows internals, kernel debugging), and **AI agents** (tool-use pipelines, MCP, automation). 
 
 <p align="center">
   <img src="assets/cycle.svg" width="640" alt="Build, Break, Understand, Rebuild"/>
@@ -18,15 +15,6 @@ Based in Lusaka, Zambia 🇿🇲, studying Computer Engineering at Copperbelt Un
 
 <img src="assets/wave-separator.svg" width="100%" alt=""/>
 
-## 一 · 取り組み — What I'm working on
-
-- **Agentic reverse engineering.** 👁️ Digging into REA internals — state machines, PE/ELF parsing, the plumbing that lets an agent reason about a binary instead of guessing at it.
-
-- **Systems internals.** 🕳️ Windows debugging, native binaries, the layer where the abstraction stops being convenient and starts being true.
-
-- **AI agents and tooling.** 👾 MCP servers, tool-use pipelines, automation that does real work rather than demo work.
-
-- **Embedded / IoT.** ⚡ ESP32 boards, KiCad PCBs that (somehow) work on the first try.
 
 <p align="center">
   <img src="assets/stack-map.svg" width="860" alt="Technical stack map: C#/.NET, TypeScript, Python, React, reverse engineering, Windows internals, ESP32, KiCad, kernel debugging, MCP servers, AI agents, Git, GitHub Actions"/>
@@ -34,20 +22,7 @@ Based in Lusaka, Zambia 🇿🇲, studying Computer Engineering at Copperbelt Un
 
 ---
 
-## 二 · 読書 — Currently reading
-
-| Book | Author | Progress |
-|------|--------|----------|
-| Reverse Engineering for Beginners | Dennis Yurichev | ████████░░░░░░░░ 60% |
-| Windows Internals | Pavel Yosifovich | ██████░░░░░░░░░░ 40% |
-| SICP | Abelson & Sussman | ████░░░░░░░░░░░░ 30% |
-| Data-Intensive Applications | Martin Kleppmann | ░░░░░░░░░░░░░░░░ 0% |
-
-*the Kleppmann book has been at 0% for a while and is judging me from across the room 📜*
-
----
-
-## 三 · 休憩 — Off the clock
+ 休憩 > Off the clock
 
 - ♟️ Chess on [chess.com/@whitney_theguy](https://chess.com/member/whitney_theguy) — Elo is temporary, blunders are forever 💀
 - 🎮 CoD: Mobile
@@ -57,23 +32,11 @@ Based in Lusaka, Zambia 🇿🇲, studying Computer Engineering at Copperbelt Un
 
 <!--STARTS_HERE_QUOTE-->
 <p align="center">
-  <i>「「滅びの道は善意で舗装されている」」 — The road to ruin is paved with good intentions.</i>
+  <i>「「滅びの道は善意で舗装されている」」 >> The road to ruin is paved with good intentions.</i>
 </p>
 <!--ENDS_HERE_QUOTE-->
 
 ---
-
-<details>
-<summary><b>🗺️ Learning goals</b></summary>
-
-- [ ] Deepen PE/ELF parsing in REA
-- [ ] Build a motion design component library
-- [ ] Experiment with ElectricSQL + CRDTs
-- [ ] Write about Windows internals debugging
-- [ ] Learn Lean 4 for formal verification
-- [ ] Build a local-first sync engine
-
-</details>
 
 <details>
 <summary><b>🎖️ Achievements</b></summary>
@@ -90,7 +53,7 @@ Based in Lusaka, Zambia 🇿🇲, studying Computer Engineering at Copperbelt Un
 
 ---
 
-## 四 · 連絡先 — Find me
+> Find me
 
 <a href="https://github.com/WhitneyTheByteWiz">
   <img src="https://img.shields.io/badge/GitHub-Wh1tn3yJR-1F1F1F?style=flat-square&logo=github&logoColor=E8E2D4" alt="GitHub"/>
