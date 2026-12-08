@@ -60,16 +60,9 @@ Most of my time goes into **reverse engineering** (PE/ELF parsing, state machine
 <a href="mailto:whitneyjrsyulikwa@gmail.com">
   <img src="https://img.shields.io/badge/Email-get%20in%20touch-C9A44C?style=flat-square&logo=gmail&logoColor=E8E2D4" alt="Email"/>
 </a>
-
-</a>
 <a href="https://chess.com/member/whitney_theguy">
   <img src="https://img.shields.io/badge/chess.com-whitney__theguy-8A8A8A?style=flat-square&logo=chessdotcom&logoColor=0D0D0D" alt="Chess"/>
 </a>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=WhitneyTheByteWiz&style=flat-square&color=C9A44C&label=views"/>
-</p>
-
 ---
 
 <img src="assets/wave-separator.svg" width="100%" alt=""/>
