@@ -31,7 +31,7 @@ Most of my time goes into **reverse engineering** (PE/ELF parsing, state machine
 
 <!--STARTS_HERE_QUOTE-->
 <p align="center">
-  <i> "滅びの道は善意で舗装されている" >> The road to ruin is paved with good intentions.</i>
+  <i>「「危うきに近寄らず」」 — Keep clear of danger, and danger keeps clear of you.</i>
 </p>
 <!--ENDS_HERE_QUOTE-->
 
