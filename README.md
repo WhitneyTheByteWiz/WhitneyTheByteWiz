@@ -31,7 +31,7 @@ Most of my time goes into **reverse engineering** (PE/ELF parsing, state machine
 
 <!--STARTS_HERE_QUOTE-->
 <p align="center">
-  <i>「「危うきに近寄らず」」 — Keep clear of danger, and danger keeps clear of you.</i>
+  <i>「「七転び八起き」」 — Fall seven times, stand up eight.</i>
 </p>
 <!--ENDS_HERE_QUOTE-->
 
