@@ -31,7 +31,7 @@ Most of my time goes into **reverse engineering** (PE/ELF parsing, state machine
 
 <!--STARTS_HERE_QUOTE-->
 <p align="center">
-  <i>「「七転び八起き」」 — Fall seven times, stand up eight.</i>
+  <i>「「花は桜木、人は武士」」 — As the flower is the cherry blossom, so the person is the samurai.</i>
 </p>
 <!--ENDS_HERE_QUOTE-->
 
