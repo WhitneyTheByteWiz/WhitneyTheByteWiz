@@ -31,7 +31,7 @@ Most of my time goes into **reverse engineering** (PE/ELF parsing, state machine
 
 <!--STARTS_HERE_QUOTE-->
 <p align="center">
-  <i>「「花は桜木、人は武士」」 — As the flower is the cherry blossom, so the person is the samurai.</i>
+  <i>「「水は器に従う」」 — Water takes the shape of its vessel — adapt, endure.</i>
 </p>
 <!--ENDS_HERE_QUOTE-->
 
