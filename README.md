@@ -31,7 +31,7 @@ Most of my time goes into **reverse engineering** (PE/ELF parsing, state machine
 
 <!--STARTS_HERE_QUOTE-->
 <p align="center">
-  <i>「「水は器に従う」」 — Water takes the shape of its vessel — adapt, endure.</i>
+  <i>「「虎穴に入らずんば虎子を得ず」」 — Enter the tiger's den, or the tiger's cub is never won.</i>
 </p>
 <!--ENDS_HERE_QUOTE-->
 
