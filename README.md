@@ -31,7 +31,7 @@ Most of my time goes into **reverse engineering** (PE/ELF parsing, state machine
 
 <!--STARTS_HERE_QUOTE-->
 <p align="center">
-  <i>「「虎穴に入らずんば虎子を得ず」」 — Enter the tiger's den, or the tiger's cub is never won.</i>
+  <i>「「能ある鷹は爪を隠す」」 — The hawk with great skill hides its talons.</i>
 </p>
 <!--ENDS_HERE_QUOTE-->
 
