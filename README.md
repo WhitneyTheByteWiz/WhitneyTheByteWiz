@@ -7,10 +7,6 @@
 </p>
 
 <p align="center">
-  <img src="assets/jjk-banner.jpg" width="640" alt="Jujutsu Kaisen cursed spirit artwork"/>
-</p>
-
-<p align="center">
   <img src="assets/cycle.svg" width="640" alt="Build, Break, Understand, Rebuild"/>
 </p>
 
@@ -23,6 +19,8 @@
 </p>
 
 ---
+
+> Find me
 
 <a href="https://github.com/WhitneyTheByteWiz">
   <img src="https://img.shields.io/badge/GitHub-WhitneyTheByteWiz-1F1F1F?style=flat-square&logo=github&logoColor=E8E2D4" alt="GitHub"/>
