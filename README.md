@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header-jjk.gif" width="640" alt="Sukuna vs Mahoraga — Jujutsu Kaisen"/>
+  <img src="assets/header-jjk.gif" width="480" alt="Sukuna vs Mahoraga — Jujutsu Kaisen"/>
 </p>
 
 <p align="center">
