@@ -2,14 +2,12 @@
   <img src="assets/header-jjk.gif" width="100%" alt="Sukuna vs Mahoraga — Jujutsu Kaisen"/>
 </p>
 
-# Whitney Jr.
-
-> Computer Engineering student at Copperbelt University, Lusaka · Zambia
-
-Most of my time goes into **reverse engineering** (PE/ELF parsing, state machines, REA internals), **systems work** (native binaries, Windows internals, kernel debugging), and **AI agents** (tool-use pipelines, MCP, automation). I build advanced things at low cost — and I'm working toward the world's most advanced chip companies.
+<p align="center">
+  <img src="assets/jjk-text.svg" width="100%" alt="Whitney Jr. — Computer Engineering student at Copperbelt University, Lusaka, Zambia. Reverse engineering, systems work, and AI agents. Currently building TUICAD, a browser chip-design simulator, and OpenCode Bridge. Contributing to morluto/rea, typescript-eslint, Electron, PyTorch, Grafana, and Prometheus."/>
+</p>
 
 <p align="center">
-  <img src="assets/jjk-banner.jpg" width="100%" alt="Maki Zenin with her cursed sword — Jujutsu Kaisen"/>
+  <img src="assets/jjk-banner.jpg" width="100%" alt="Jujutsu Kaisen cursed spirit artwork"/>
 </p>
 
 <p align="center">
@@ -20,16 +18,6 @@ Most of my time goes into **reverse engineering** (PE/ELF parsing, state machine
 
 <img src="assets/wave-separator.svg" width="100%" alt=""/>
 
-## Currently building
-
-- **TUICAD** — a KiCad automation skill that turns plain-English intent into real PCB projects (schematic → DRC gate → Gerbers/BOM). Your terminal AI designs; TUICAD builds. → [WhitneyTheByteWiz/tuicad](https://github.com/WhitneyTheByteWiz/tuicad)
-- **Browser chip-design simulator** — my long-game portfolio piece, aimed at top-tier AI/chip engineering.
-- **OpenCode Bridge** — pair your phone to OpenCode (QR + tunnel) and drive your desktop agent from anywhere. → [WhitneyTheByteWiz/opencode-bridge](https://github.com/WhitneyTheByteWiz/opencode-bridge)
-
-## Open source
-
-Contributing to **morluto/rea** (reverse-engineering MCP/CLI), **typescript-eslint**, **Electron**, **PyTorch**, **Grafana**, and **Prometheus** — small, verified fixes: bugfixes, tests, docs, converters.
-
 <p align="center">
   <img src="assets/stack-map.svg" width="860" alt="Technical stack map: C#/.NET, TypeScript, Python, React, reverse engineering, Windows internals, ESP32, KiCad, kernel debugging, MCP servers, AI agents, Git, GitHub Actions"/>
 </p>
@@ -37,31 +25,6 @@ Contributing to **morluto/rea** (reverse-engineering MCP/CLI), **typescript-esli
 ---
 
 <img src="assets/wave-separator.svg" width="100%" alt=""/>
-
-休憩 > Off the clock
-
-- ♟️ Chess on [chess.com/@whitney_theguy](https://chess.com/member/whitney_theguy) — Elo is temporary, blunders are forever 💀
-- 🎮 CoD: Mobile
-- 🪂 PUBG Mobile
-
----
-
-<details>
-<summary><b>🎖️Achievements</b></summary>
-
-<p align="center">
-  <img src="https://github.githubassets.com/assets/pull-shark-default-8b04c2bd058e.png" width="52" alt="Pull Shark"/>
-  <img src="https://github.githubassets.com/assets/quickdraw-default-39c6aec8ff89.png" width="52" alt="Quickdraw"/>
-  <img src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" width="52" alt="YOLO"/>
-  <img src="https://github.githubassets.com/assets/pair-extraordinaire-default-a0b2b472348c.png" width="52" alt="Pair Extraordinaire"/>
-  <img src="https://github.githubassets.com/assets/starstruck-default-b71ec4d7766a.png" width="52" alt="Starstruck"/>
-</p>
-
-</details>
-
----
-
-> Find me
 
 <a href="https://github.com/WhitneyTheByteWiz">
   <img src="https://img.shields.io/badge/GitHub-WhitneyTheByteWiz-1F1F1F?style=flat-square&logo=github&logoColor=E8E2D4" alt="GitHub"/>
