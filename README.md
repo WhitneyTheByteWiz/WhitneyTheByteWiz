@@ -6,6 +6,8 @@
   <img src="assets/jjk-text.svg" width="100%" alt="Whitney Jr. — Computer Engineering student at Copperbelt University, Lusaka, Zambia. Reverse engineering, systems work, and AI agents. Currently building TUICAD, a browser chip-design simulator, and OpenCode Bridge. Contributing to morluto/rea, typescript-eslint, Electron, PyTorch, Grafana, and Prometheus."/>
 </p>
 
+<img src="assets/wave-separator.svg" width="100%" alt=""/>
+
 <p align="center">
   <img src="assets/cycle.svg" width="640" alt="Build, Break, Understand, Rebuild"/>
 </p>
@@ -37,5 +39,3 @@
 <p align="center">
   <img src="assets/footer.svg" width="100%" alt="footer"/>
 </p>
-
-<img src="assets/wave-separator.svg" width="100%" alt=""/>
