@@ -34,15 +34,6 @@ Contributing to **morluto/rea** (reverse-engineering MCP/CLI), **typescript-esli
 
 <img src="assets/wave-separator.svg" width="100%" alt=""/>
 
-## Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=WhitneyTheByteWiz&show_icons=true&hide_border=true&include_all_commits=true" alt="WhitneyTheByteWiz's GitHub stats"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=WhitneyTheByteWiz&layout=compact&hide_border=true" alt="Most used languages"/>
-</p>
-
----
-
 休憩 > Off the clock
 
 - ♟️ Chess on [chess.com/@whitney_theguy](https://chess.com/member/whitney_theguy) — Elo is temporary, blunders are forever 💀
