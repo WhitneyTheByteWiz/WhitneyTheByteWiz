@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/jjk-banner.jpg" width="100%" alt="Jujutsu Kaisen cursed spirit artwork"/>
+  <img src="assets/jjk-banner.jpg" width="640" alt="Jujutsu Kaisen cursed spirit artwork"/>
 </p>
 
 <p align="center">
