@@ -24,8 +24,6 @@
 
 ---
 
-<img src="assets/wave-separator.svg" width="100%" alt=""/>
-
 <a href="https://github.com/WhitneyTheByteWiz">
   <img src="https://img.shields.io/badge/GitHub-WhitneyTheByteWiz-1F1F1F?style=flat-square&logo=github&logoColor=E8E2D4" alt="GitHub"/>
 </a>
