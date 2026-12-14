@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header-video.gif" width="100%" alt="header animation"/>
+  <img src="assets/header-jjk.gif" width="100%" alt="Sukuna vs Mahoraga — Jujutsu Kaisen"/>
 </p>
 
 # Whitney Jr.
