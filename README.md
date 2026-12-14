@@ -2,7 +2,7 @@
   <img src="assets/header-video.gif" width="100%" alt="header animation"/>
 </p>
 
-# Whitney — Jay[<.>_<.>]
+# Whitney Jr.
 
 > Computer Engineering student at Copperbelt University, Lusaka · Zambia
 
@@ -39,14 +39,6 @@ Contributing to **morluto/rea** (reverse-engineering MCP/CLI), **typescript-esli
 - ♟️ Chess on [chess.com/@whitney_theguy](https://chess.com/member/whitney_theguy) — Elo is temporary, blunders are forever 💀
 - 🎮 CoD: Mobile
 - 🪂 PUBG Mobile
-
----
-
-<!--STARTS_HERE_QUOTE-->
-<p align="center">
-  <i>「「能ある鷹は爪を隠す」」 — The hawk with great skill hides its talons.</i>
-</p>
-<!--ENDS_HERE_QUOTE-->
 
 ---
 
