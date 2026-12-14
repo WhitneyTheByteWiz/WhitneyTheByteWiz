@@ -34,8 +34,8 @@
 
 ---
 
-<img src="assets/wave-separator.svg" width="100%" alt=""/>
-
 <p align="center">
   <img src="assets/footer.svg" width="100%" alt="footer"/>
 </p>
+
+<img src="assets/wave-separator.svg" width="100%" alt=""/>
