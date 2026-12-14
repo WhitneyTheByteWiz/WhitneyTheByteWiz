@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 110" font-family="'Noto Serif JP', 'Georgia', serif">
   <defs>
     <linearGradient id="footInk" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#0D0D0D"/>
-      <stop offset="45%" stop-color="#4A4A4A"/>
-      <stop offset="70%" stop-color="#C9A44C"/>
-      <stop offset="100%" stop-color="#0D0D0D"/>
+      <stop offset="0%" stop-color="#0E0E10"/>
+      <stop offset="45%" stop-color="#4A2A2E"/>
+      <stop offset="70%" stop-color="#C1272D"/>
+      <stop offset="100%" stop-color="#0E0E10"/>
     </linearGradient>
   </defs>
-  <rect width="1200" height="110" fill="#0D0D0D"/>
+  <rect width="1200" height="110" fill="#0E0E10"/>
   <path fill="url(#footInk)" fill-opacity="0.4">
     <animate attributeName="d"
       values="M0,36 C150,64 300,16 450,36 C600,64 750,16 900,36 C1050,64 1150,16 1200,36 L1200,110 L0,110 Z;
@@ -19,7 +19,7 @@
     静けさの中で、また逢う
     <animate attributeName="opacity" values="0.5;1;0.5" dur="4s" repeatCount="indefinite"/>
   </text>
-  <text x="600" y="78" text-anchor="middle" font-size="12" fill="#8A8A8A" letter-spacing="3">
+  <text x="600" y="78" text-anchor="middle" font-size="12" fill="#9A8B84" letter-spacing="3">
     still working on it
     <animate attributeName="opacity" values="0;1" dur="1.5s" fill="freeze"/>
   </text>

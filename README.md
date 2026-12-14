@@ -9,6 +9,10 @@
 Most of my time goes into **reverse engineering** (PE/ELF parsing, state machines, REA internals), **systems work** (native binaries, Windows internals, kernel debugging), and **AI agents** (tool-use pipelines, MCP, automation). I build advanced things at low cost — and I'm working toward the world's most advanced chip companies.
 
 <p align="center">
+  <img src="assets/jjk-banner.jpg" width="100%" alt="Maki Zenin with her cursed sword — Jujutsu Kaisen"/>
+</p>
+
+<p align="center">
   <img src="assets/cycle.svg" width="640" alt="Build, Break, Understand, Rebuild"/>
 </p>
 
@@ -63,10 +67,10 @@ Contributing to **morluto/rea** (reverse-engineering MCP/CLI), **typescript-esli
   <img src="https://img.shields.io/badge/GitHub-WhitneyTheByteWiz-1F1F1F?style=flat-square&logo=github&logoColor=E8E2D4" alt="GitHub"/>
 </a>
 <a href="mailto:whitneyjrsyulikwa@gmail.com">
-  <img src="https://img.shields.io/badge/Email-get%20in%20touch-C9A44C?style=flat-square&logo=gmail&logoColor=E8E2D4" alt="Email"/>
+  <img src="https://img.shields.io/badge/Email-get%20in%20touch-C1272D?style=flat-square&logo=gmail&logoColor=white" alt="Email"/>
 </a>
 <a href="https://chess.com/member/whitney_theguy">
-  <img src="https://img.shields.io/badge/chess.com-whitney__theguy-8A8A8A?style=flat-square&logo=chessdotcom&logoColor=0D0D0D" alt="Chess"/>
+  <img src="https://img.shields.io/badge/chess.com-whitney__theguy-166534?style=flat-square&logo=chessdotcom&logoColor=white" alt="Chess"/>
 </a>
 
 ---

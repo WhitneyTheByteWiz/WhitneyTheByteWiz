@@ -1,25 +1,25 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 100" preserveAspectRatio="none">
   <defs>
     <linearGradient id="inkGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#0D0D0D"/>
-      <stop offset="35%" stop-color="#4A4A4A"/>
-      <stop offset="65%" stop-color="#8A8A8A"/>
-      <stop offset="100%" stop-color="#0D0D0D"/>
+      <stop offset="0%" stop-color="#0E0E10"/>
+      <stop offset="35%" stop-color="#4A2A2E"/>
+      <stop offset="65%" stop-color="#9A8B84"/>
+      <stop offset="100%" stop-color="#0E0E10"/>
     </linearGradient>
     <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#7A5C1E"/>
-      <stop offset="50%" stop-color="#C9A44C"/>
-      <stop offset="100%" stop-color="#7A5C1E"/>
+      <stop offset="0%" stop-color="#7F1D1D"/>
+      <stop offset="50%" stop-color="#C1272D"/>
+      <stop offset="100%" stop-color="#7F1D1D"/>
     </linearGradient>
     <linearGradient id="boneGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#2B2B2B"/>
+      <stop offset="0%" stop-color="#2A1518"/>
       <stop offset="50%" stop-color="#E8E2D4"/>
-      <stop offset="100%" stop-color="#2B2B2B"/>
+      <stop offset="100%" stop-color="#2A1518"/>
     </linearGradient>
   </defs>
 
   <!-- back swell -->
-  <path fill="#161616" fill-opacity="0.95">
+  <path fill="#180D0F" fill-opacity="0.95">
     <animate attributeName="d" dur="13s" repeatCount="indefinite"
       values="M0,44 C180,62 360,26 540,44 C720,62 900,26 1080,44 C1260,62 1380,26 1440,44 L1440,100 L0,100 Z;
               M0,44 C180,26 360,62 540,44 C720,26 900,62 1080,44 C1260,26 1380,62 1440,44 L1440,100 L0,100 Z;
@@ -27,7 +27,7 @@
   </path>
 
   <!-- charcoal swell -->
-  <path fill="#232323" fill-opacity="0.75">
+  <path fill="#231417" fill-opacity="0.75">
     <animate attributeName="d" dur="9s" repeatCount="indefinite"
       values="M0,54 C240,70 480,38 720,54 C960,70 1200,38 1440,54 L1440,100 L0,100 Z;
               M0,54 C240,38 480,70 720,54 C960,38 1200,70 1440,54 L1440,100 L0,100 Z;
